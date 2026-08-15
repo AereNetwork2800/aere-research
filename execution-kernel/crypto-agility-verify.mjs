@@ -6,7 +6,7 @@
  *
  * "Post-quantum" is not one algorithm frozen into the protocol. A chain that means to outlast the
  * cryptography it ships must be able to add a scheme and retire another without a hard fork. AERE
- * puts that in a governed on-chain registry, AereCryptoRegistry at
+ * puts that in an owner-controlled on-chain registry (the owner is a single-key account today, stated plainly rather than dressed as governance), AereCryptoRegistry at
  *   0xaE6fC596bb3eCcbf5c5D02D67B0Ef065b3Afbaa5
  * which maps each registered algorithm to the precompile that verifies it, its parameters, and a
  * status. This tool asks the live chain to prove three things:

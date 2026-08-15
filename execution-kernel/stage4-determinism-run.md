@@ -14,7 +14,9 @@ oracle. Both runs below were executed on this machine (WSL, Rust release build o
 
 Across the harness profiles (mixed-moderate and others), seeds, and thread counts (4, 8, 16),
 the state root produced by optimistic parallel Block-STM is byte-identical to the state root the
-sequential oracle produces for the same block and pre-state. Zero mismatches.
+sequential oracle produces for the same synthetic batch and pre-state. Zero mismatches. The
+batches are synthetic with designed contention; chain-2800 blocks are empty today, so a
+real-block replay under contention does not exist yet for any engine, and that is stated, not hidden.
 
 ## Negative control: disable validation, and the oracle goes red
 
@@ -39,7 +41,7 @@ the harness catches it on every profile. The source was restored immediately aft
 
 PROVES: the determinism oracle is load-bearing. A green from it means parallel and serial agree,
 because the same oracle demonstrably goes red the moment the safety mechanism that guarantees
-agreement is removed. This is the D-150 discipline applied to parallel execution: the failure
+agreement is removed. This is the negative-control discipline (a gate that has never failed cannot be believed) applied to parallel execution: the failure
 mode of concern (silent state divergence under contention) is exactly the one the negative control
 plants and the oracle catches.
 
