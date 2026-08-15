@@ -1,0 +1,22 @@
+[package]
+name = "fri-extractor"
+version = "0.0.0"
+edition = "2021"
+
+[dependencies]
+p3-fri = "=0.4.3-succinct"
+p3-challenger = "=0.4.3-succinct"
+p3-dft = "=0.4.3-succinct"
+p3-baby-bear = "=0.4.3-succinct"
+p3-poseidon2 = "=0.4.3-succinct"
+p3-symmetric = "=0.4.3-succinct"
+p3-merkle-tree = "=0.4.3-succinct"
+p3-commit = "=0.4.3-succinct"
+p3-matrix = "=0.4.3-succinct"
+p3-field = "=0.4.3-succinct"
+p3-util = "=0.4.3-succinct"
+rand = "0.8"
+rand_xoshiro = "0.6"
+
+[profile.dev]
+opt-level = 0

@@ -1,0 +1,9 @@
+=======================================================
+CORRECTNESS HARNESS
+  profiles              : 6
+  batches per profile   : 200
+  thread counts         : [1, 2, 4, 8, 16]
+  total (batch x threads) comparisons: 6000
+  mismatches            : 0
+  RESULT: PASS -- parallel Block-STM == sequential on ALL cases
+=======================================================

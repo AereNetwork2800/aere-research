@@ -1,0 +1,111 @@
+{
+  "chainId": 28777,
+  "vectors": 8,
+  "integration_all_pass": true,
+  "avg_verify_gas_in_evm": 9140858,
+  "avg_verify_gas_precompile": 7186367,
+  "avg_verify_gas_drop": 1954490,
+  "avg_verify_pct_drop": 21.4,
+  "avg_hashToPoint_gas_in_evm": 2281180,
+  "avg_hashToPoint_gas_precompile": 311480,
+  "deploy_gas_in_evm": 9563686,
+  "deploy_gas_precompile": 9699394,
+  "rows": [
+    {
+      "tc": "0",
+      "accept_v0": true,
+      "accept_v1": true,
+      "reject_tampered_v0": true,
+      "reject_tampered_v1": true,
+      "verify_gas_in_evm": 9149974,
+      "verify_gas_precompile": 7250589,
+      "verify_gas_drop": 1899385,
+      "hashToPoint_gas_in_evm": 2225647,
+      "hashToPoint_gas_precompile": 311480
+    },
+    {
+      "tc": "1",
+      "accept_v0": true,
+      "accept_v1": true,
+      "reject_tampered_v0": true,
+      "reject_tampered_v1": true,
+      "verify_gas_in_evm": 9076204,
+      "verify_gas_precompile": 7177224,
+      "verify_gas_drop": 1898980,
+      "hashToPoint_gas_in_evm": 2225239,
+      "hashToPoint_gas_precompile": 311480
+    },
+    {
+      "tc": "2",
+      "accept_v0": true,
+      "accept_v1": true,
+      "reject_tampered_v0": true,
+      "reject_tampered_v1": true,
+      "verify_gas_in_evm": 9070452,
+      "verify_gas_precompile": 7173092,
+      "verify_gas_drop": 1897360,
+      "hashToPoint_gas_in_evm": 2223606,
+      "hashToPoint_gas_precompile": 311480
+    },
+    {
+      "tc": "3",
+      "accept_v0": true,
+      "accept_v1": true,
+      "reject_tampered_v0": true,
+      "reject_tampered_v1": true,
+      "verify_gas_in_evm": 9085990,
+      "verify_gas_precompile": 7186605,
+      "verify_gas_drop": 1899385,
+      "hashToPoint_gas_in_evm": 2225647,
+      "hashToPoint_gas_precompile": 311480
+    },
+    {
+      "tc": "4",
+      "accept_v0": true,
+      "accept_v1": true,
+      "reject_tampered_v0": true,
+      "reject_tampered_v1": true,
+      "verify_gas_in_evm": 9293548,
+      "verify_gas_precompile": 7170907,
+      "verify_gas_drop": 2122641,
+      "hashToPoint_gas_in_evm": 2450637,
+      "hashToPoint_gas_precompile": 311480
+    },
+    {
+      "tc": "5",
+      "accept_v0": true,
+      "accept_v1": true,
+      "reject_tampered_v0": true,
+      "reject_tampered_v1": true,
+      "verify_gas_in_evm": 9303401,
+      "verify_gas_precompile": 7181570,
+      "verify_gas_drop": 2121831,
+      "hashToPoint_gas_in_evm": 2449821,
+      "hashToPoint_gas_precompile": 311480
+    },
+    {
+      "tc": "6",
+      "accept_v0": true,
+      "accept_v1": true,
+      "reject_tampered_v0": true,
+      "reject_tampered_v1": true,
+      "verify_gas_in_evm": 9070416,
+      "verify_gas_precompile": 7171031,
+      "verify_gas_drop": 1899385,
+      "hashToPoint_gas_in_evm": 2225647,
+      "hashToPoint_gas_precompile": 311480
+    },
+    {
+      "tc": "7",
+      "accept_v0": true,
+      "accept_v1": true,
+      "reject_tampered_v0": true,
+      "reject_tampered_v1": true,
+      "verify_gas_in_evm": 9076879,
+      "verify_gas_precompile": 7179924,
+      "verify_gas_drop": 1896955,
+      "hashToPoint_gas_in_evm": 2223198,
+      "hashToPoint_gas_precompile": 311480
+    }
+  ]
+}

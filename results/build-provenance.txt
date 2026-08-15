@@ -1,0 +1,6 @@
+base_commit=d203201 remove pre EIP8 handshake support (#10257)
+besu/v26.7-develop-cc6bf56/linux-x86_64/openjdk-java-21
+fork commits:
+cc6bf56 AERE PQC: add ML-KEM-768 (0x0AE6) + Falcon HashToPoint (0x0AE7) precompiles
+c8d2ef9 AERE PQC fork baseline (0x0AE1-0x0AE5)
+d203201 remove pre EIP8 handshake support (#10257)

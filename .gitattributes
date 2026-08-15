@@ -1,0 +1,4 @@
+formal-consensus/** text eol=lf
+kat/** -text
+bench/** text eol=lf
+*.pyc binary

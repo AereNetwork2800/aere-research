@@ -1,0 +1,9 @@
+==== ENV ====
+Linux bench-host 6.8.0-117-generic #117-Ubuntu SMP PREEMPT_DYNAMIC Tue May  5 19:26:24 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+16
+Model name:                              (processor model omitted)
+BIOS Model name:                         NotSpecified  CPU @ 2.0GHz
+Thread(s) per core:                      1
+Core(s) per socket:                      16
+Socket(s):                               1
+rustc 1.97.0 (2d8144b78 2026-07-07)
