@@ -27,7 +27,7 @@ CONSENSUS_MODELS = [
     ("QBFT/IBFT 2.0 SAFETY (agreement)",         "qbft_safety_smt.py"),
     ("Falcon LOG-ONLY no-op",                    "falcon_logonly_noop_smt.py"),
     ("Falcon BLOCKING safety/liveness/N>=7",     "falcon_blocking_smt.py"),
-    ("Anchor THRESHOLD safety (K=3 of 9 on anchor blocks since 13,034,000, registry rotation)", "anchor_blocking_quorum_smt.py"),
+    ("Anchor THRESHOLD safety (K=3 of 9 on anchor blocks since 2026-08-14, registry rotation)", "anchor_blocking_quorum_smt.py"),
     ("PQC ACTIVATION transition safety (log-only->blocking + contract-anchored registry)", "qbft_pqc_activation_smt.py"),
     ("QBFT LIVENESS (partial synchrony)",        "qbft_liveness_smt.py"),
     ("QBFT explicit-Prepare counting (2026-07-14 2nd-client bug+fix)", "qbft_prepare_counting_smt.py"),

@@ -3,7 +3,7 @@
 # anchor_blocking_quorum_smt.py
 #
 # MACHINE-CHECKED (z3) proof of ANCHOR-THRESHOLD SAFETY for the AERE post-quantum
-# anchor (every 32nd block, minimum K=3 seals since height 13,034,000).
+# anchor (every 32nd block, minimum K=3 seals since 2026-08-14).
 #
 # CORRECTION 2026-08-19: this file used to call the property "blocking-quorum safety
 # once the blocking fork is active (height >= 14,050,000)". The fork property
@@ -13,7 +13,7 @@
 # K=3 distinct valid seals on anchor blocks (f+1 of 9, not a quorum), none elsewhere.
 #
 #   INVARIANT (the task target):
-#     Since height 13,034,000, no ANCHOR block can be finalized with fewer
+#     Since 2026-08-14, no ANCHOR block can be finalized with fewer
 #     than K=3 valid Falcon seals from DISTINCT signers of the registry ACTIVE
 #     at that height; and a NON-anchor block requires no seals at all.
 #
