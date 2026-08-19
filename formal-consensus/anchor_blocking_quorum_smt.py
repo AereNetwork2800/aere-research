@@ -2,11 +2,18 @@
 # -----------------------------------------------------------------------------
 # anchor_blocking_quorum_smt.py
 #
-# MACHINE-CHECKED (z3) proof of BLOCKING-QUORUM SAFETY for the AERE post-quantum
-# anchor once the blocking fork is active (height >= 14,050,000).
+# MACHINE-CHECKED (z3) proof of ANCHOR-THRESHOLD SAFETY for the AERE post-quantum
+# anchor (every 32nd block, minimum K=3 seals since height 13,034,000).
+#
+# CORRECTION 2026-08-19: this file used to call the property "blocking-quorum safety
+# once the blocking fork is active (height >= 14,050,000)". The fork property
+# aere.falcon.forkBlock=14050000 arms a per-block rule that the shipped client
+# retires at aere.pq.anchorBlock (13,014,000), so it changed no enforcement; the
+# invariant below never depended on it and is stated for what the chain enforces:
+# K=3 distinct valid seals on anchor blocks (f+1 of 9, not a quorum), none elsewhere.
 #
 #   INVARIANT (the task target):
-#     With the blocking fork active, no ANCHOR block can be finalized with fewer
+#     Since height 13,034,000, no ANCHOR block can be finalized with fewer
 #     than K=3 valid Falcon seals from DISTINCT signers of the registry ACTIVE
 #     at that height; and a NON-anchor block requires no seals at all.
 #
@@ -17,7 +24,7 @@
 #   min-seals schedule on heights: 13014000:0, 13034000:3  (so K=3 at the fork)
 #   producer write cap maxSeals = 5
 #   emergency minSealsCeiling can only LOWER the effective K, never raise it
-#   blocking fork from 14,050,000: no block finalizes without the Falcon quorum
+#   (the fork height 14,050,000 changed no enforcement; see the correction above)
 #   registry rotation on heights: 13014000 -> 7 keys, 13600000 -> 9 keys,
 #   every height covered by EXACTLY one registry
 #
