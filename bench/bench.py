@@ -21,6 +21,7 @@ from web3 import Web3
 from eth_account import Account
 
 RPC = "http://127.0.0.1:8545"
+# AERE-SINTETIC: cheia de proba 0x..01 pentru un nod local (localhost:8545); nu e a nimanui
 KEY = "0x0000000000000000000000000000000000000000000000000000000000000001"
 acct = Account.from_key(KEY)
 

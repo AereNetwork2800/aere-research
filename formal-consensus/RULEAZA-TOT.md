@@ -31,7 +31,7 @@ tally-ul de linii de verdict.
 models run: 35   passed: 35   (14 consensus + 11 contract + 10 application)
 verdict lines: 282 PROVED   149 CEX-FOUND   0 FAILED
 wall time:  ~39s total   (cel mai lent: qbft_safety_smt.py ~23s)
-coverage: 35 of 35 *_smt.py files wired
+coverage: 36 of 36 *_smt.py files wired (2026-09-02: + pq_message_enforcement_smt.py)
 RESULT: ALL MODELS PASS (proofs PROVED, negative controls fired)
 ```
 
