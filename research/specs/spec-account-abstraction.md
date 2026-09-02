@@ -3,7 +3,7 @@
 **Chain:** AERE Network, chain ID 2800 (`0xAF0`)
 **Consensus:** Hyperledger Besu QBFT, 0.5-second target blocks, sub-second finality, seven validators
 **EVM ruleset:** Pectra (Prague/Cancun) plus Fusaka (Osaka), functional parity with Ethereum mainnet
-**Source of truth for addresses:** `aerenew/sdk-js/src/addresses.ts`
+**Source of truth for addresses:** `sdk-js/src/addresses.ts`
 **Contract source:** `aerenew/contracts/contracts/`
 
 This document specifies the wallet and onboarding layer of AERE: passkey smart accounts, the ERC-4337 EntryPoint, the four gasless paymasters, EIP-7702 EOA delegation, the ERC-7579 modular account line, ERC-6551 token-bound accounts, and the post-quantum smart account. It states plainly what is live on mainnet 2800 today, what is source-complete but not yet deployed, which live contracts are deprecated and what replaced them, and where the current design has seams. Honesty about the seams is deliberate: this is an engineering reference, not marketing copy.

@@ -1,7 +1,7 @@
 # AERE Token-Economic Mechanisms: Burn, Sink Flywheel, and Staking
 
 Subsystem specification. AERE Network mainnet, Chain ID 2800 (Hyperledger Besu QBFT; measured mean block interval 0.5175 s over the 2,000 blocks to head 11,810,041 on 2026-08-01; seven validators, f=2, commit quorum 5 of 7, one operator).
-Source of truth for addresses: `aerenew/sdk-js/src/addresses.ts`. Source of truth for logic: `aerenew/contracts/contracts/`.
+Source of truth for addresses: `sdk-js/src/addresses.ts`. Source of truth for logic: `aerenew/contracts/contracts/`.
 Solidity 0.8.23, OpenZeppelin 4.9.6.
 
 ## Scope and honesty preface

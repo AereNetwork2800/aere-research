@@ -300,7 +300,7 @@ Stating these plainly is deliberate. For a chain with thin usage and a small val
 
 ## 10. Address and artifact appendix (verbatim)
 
-CANONICAL, from `aerenew/sdk-js/src/addresses.ts`:
+CANONICAL, from `sdk-js/src/addresses.ts`:
 
 | Contract | Address |
 |---|---|

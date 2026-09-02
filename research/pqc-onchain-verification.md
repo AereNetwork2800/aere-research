@@ -29,7 +29,7 @@ Every verifier discussed here is deployed with no owner, no admin, and no upgrad
 
 ## 3. The schemes AERE verifies on-chain
 
-The deployed suite spans both families that NIST is standardizing for signatures: stateless and stateful hash-based schemes, and structured-lattice schemes. The table below lists each verifier with its live address on chain 2800, the parameter set, and the artifact sizes that drive its gas cost. All addresses are copied verbatim from the canonical SDK registry (`aerenew/sdk-js/src/addresses.ts`).
+The deployed suite spans both families that NIST is standardizing for signatures: stateless and stateful hash-based schemes, and structured-lattice schemes. The table below lists each verifier with its live address on chain 2800, the parameter set, and the artifact sizes that drive its gas cost. All addresses are copied verbatim from the canonical SDK registry (`sdk-js/src/addresses.ts`).
 
 | Scheme | Contract | Address (chain 2800) | Family | Key params | Sizes |
 | --- | --- | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ With those caveats stated, the narrowest defensible comparative statement is thi
 
 ## Appendix A: Live address registry (chain 2800)
 
-All addresses copied verbatim from `aerenew/sdk-js/src/addresses.ts`.
+All addresses copied verbatim from `sdk-js/src/addresses.ts`.
 
 - AerePQCVerifier (WOTS+): `0x1cE2949e8cE3f1A77b178aF767a4455c08ec6F82`
 - AereLatticeVerifier (n=64 demo core): `0x60c06E6A3CC201B46A16650be096C6E45424dfD9`
