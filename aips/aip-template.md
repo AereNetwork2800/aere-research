@@ -12,12 +12,19 @@
 | Status | Draft / Review / Last Call / Final / Living / Withdrawn / Stagnant |
 | Created | YYYY-MM-DD |
 | Requires | Comma-separated AIP numbers, or None |
+| Supersedes | AIP number this replaces, or None |
+| Superseded-By | AIP number that replaces this, or None |
 | Ratification | Foundation-ratified (pre-decentralization), or the governance basis in force |
+
+`Supersedes` and `Superseded-By` are written as a pair: if this AIP supersedes
+AIP-N, then AIP-N gets `Superseded-By: <this number>` in the same change. A
+reader must be able to follow `Superseded-By` from any AIP to the current text.
 
 ## Abstract
 
 Two to four sentences. State what the AIP does in plain language. A reader should
-understand the whole change from this paragraph alone.
+understand the whole change from this paragraph alone. If this document backfills
+a change that already shipped, say so here.
 
 ## Motivation
 
@@ -33,9 +40,9 @@ with their values. For a consensus change, give the exact configuration keys and
 values and the activation point. Use MUST / SHOULD / MAY where a requirement is
 binding on implementers.
 
-For anything that touches gas or size, cite only numbers that are measured
-on-chain or sourced from a repo fixture. Label any unmeasured number as
-"to be measured".
+Every quantity carries its provenance: **measured** (reproducible from the chain
+or a repo fixture), **spec** (a configured or standardized value), or
+**estimate**. An unmeasured quantity is written "to be measured", never guessed.
 
 ## Rationale
 
@@ -51,7 +58,8 @@ breaks.
 
 Attack surface, trust assumptions, and known weaknesses. This section is required
 and must be honest. If the change depends on a trusted operator, a small
-validator set, or an unaudited contract, say so here.
+validator set, or an unaudited contract, say so here. Do not delete this header;
+"None" is a claim a reader can challenge, an absent section is not.
 
 ## Reference Implementation and On-Chain Deployment
 
@@ -60,7 +68,18 @@ address(es) copied verbatim from `sdk-js/src/addresses.ts`, and the proving
 transaction hashes and block numbers where available. For a not-yet-live change:
 the branch or spec that implements it and the plan to ship.
 
+## Errata
+
+Corrections to factual errors found after this AIP reached Final. Each entry is
+dated, states what the document said, and states what is correct. The erroneous
+text above is **not** edited away. "None" until there is one.
+
+## Post-Acceptance Outcome Record
+
+What actually happened after the change shipped, including where the outcome
+differs from what this document expected. Appended and dated; never edits the
+original claim. Omit this section entirely while the AIP is pre-Final.
+
 ## Copyright
 
 Released to the public domain (CC0). No rights reserved.
-</content>

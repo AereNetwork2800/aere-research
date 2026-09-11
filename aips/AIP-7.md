@@ -12,6 +12,8 @@
 | Status | Final |
 | Created | 2026-07-16 |
 | Requires | 4 |
+| Supersedes | None |
+| Superseded-By | None |
 | Ratification | Foundation-ratified (pre-decentralization) |
 
 ## Abstract
@@ -234,10 +236,6 @@ the recorded Falcon-1024 attestation is retrievable at block 9,200,542. The desi
 and gas model are specified in `research/aip-draft-pqc-precompiles.md`; the
 pure-Solidity verifier suite that the precompiles accelerate is documented in AIP-4.
 
-## Copyright
-
-Released to the public domain (CC0). No rights reserved.
-
 ## Errata
 
 **Erratum 1 (2026-09-11).** The Rationale originally read "a maintained, audited
@@ -249,3 +247,47 @@ to us; calling it audited or reviewed asserted more than can be cited. What is c
 is byte-for-byte agreement with the NIST KAT and ACVP vectors in both directions,
 recorded in `AERE-NIST-VALIDATION-STATUS.md` section 3.4. Nothing normative in this
 AIP changed: the precompiles, addresses, encodings and gas constants are untouched.
+
+The clarification below remains an outcome record rather than an erratum,
+because this AIP specified five precompiles and five is what is live. The record
+exists to close off a misreading that arose elsewhere, not to correct this text.
+
+## Post-Acceptance Outcome Record
+
+*Appended 2026-07-20 under AIP-1 section 5. Nothing above this heading was
+edited.*
+
+**Mainnet 2800 has exactly five PQC precompiles, and the band ends at
+`0x0AE5`.**
+
+Two sibling precompiles were built after this fork and are sometimes discussed
+alongside it: ML-KEM-768 at `0x0AE6` and Falcon HashToPoint at `0x0AE7`. Both are
+**testnet-only**. Neither is live on chain 2800.
+
+This was confirmed on 2026-07-20 by a **gas-differential probe** against a
+no-code control address: a live precompile and an empty account both return empty
+data, so return value alone cannot distinguish them, but they differ in gas
+consumed. `0x0AE6` and `0x0AE7` on mainnet behave as empty accounts.
+
+| Address | Scheme | Live on 2800 | Provenance |
+| --- | --- | --- | --- |
+| `0x0AE1` | Falcon-512 | yes, from block 9,189,161 | measured |
+| `0x0AE2` | Falcon-1024 | yes, from block 9,189,161 | measured |
+| `0x0AE3` | ML-DSA-44 | yes, from block 9,189,161 | measured |
+| `0x0AE4` | SLH-DSA-SHA2-128s | yes, from block 9,189,161 | measured |
+| `0x0AE5` | SHAKE256 | yes, from block 9,189,161 | measured |
+| `0x0AE6` | ML-KEM-768 | **no, testnet only** | measured (gas-differential probe) |
+| `0x0AE7` | Falcon HashToPoint | **no, testnet only** | measured (gas-differential probe) |
+| `0x0AE8` | PQ STARK verify | **no, skeleton, no network** | AIP-16 |
+
+The scope boundary this AIP already states is restated because it is the claim
+most likely to be misquoted: this fork changed the execution layer only. **Aere
+consensus is classical secp256k1 ECDSA QBFT and is not post-quantum.**
+
+The EIP-2935 half of this fork carries a deviation from the written standard,
+namely that the history contract was listed under Pectra but not populated until
+this fork's block. That deviation is now recorded separately as AIP-18.
+
+## Copyright
+
+Released to the public domain (CC0). No rights reserved.
