@@ -123,9 +123,9 @@ verifiers are already heavily optimized (hand-written Keccak-f assembly) and the
 remaining cost is intrinsic. Only native code removes it, which is the same
 reasoning that justified RIP-7951 and EIP-2537 on Ethereum.
 
-Wrapping a maintained, audited native library (Bouncy Castle) rather than
-hand-rolling the verify keeps the security boundary at a reviewed implementation
-plus a thin parsing adapter. The classloader-isolation boundary exists because Besu
+Wrapping a maintained native library (Bouncy Castle) rather than
+hand-rolling the verify keeps the security boundary at one widely used
+implementation plus a thin parsing adapter. The classloader-isolation boundary exists because Besu
 bundles an older Bouncy Castle, and a naive classpath addition risks silently
 binding the wrong implementation.
 
@@ -237,3 +237,15 @@ pure-Solidity verifier suite that the precompiles accelerate is documented in AI
 ## Copyright
 
 Released to the public domain (CC0). No rights reserved.
+
+## Errata
+
+**Erratum 1 (2026-09-11).** The Rationale originally read "a maintained, audited
+native library (Bouncy Castle)" and "a reviewed implementation". Both adjectives are
+withdrawn and the sentence now reads "a maintained native library" and "one widely
+used implementation". Aere Network ships `bcprov-jdk18on`, which is not a FIPS
+validated cryptographic module and for which no published third-party review is known
+to us; calling it audited or reviewed asserted more than can be cited. What is citable
+is byte-for-byte agreement with the NIST KAT and ACVP vectors in both directions,
+recorded in `AERE-NIST-VALIDATION-STATUS.md` section 3.4. Nothing normative in this
+AIP changed: the precompiles, addresses, encodings and gas constants are untouched.
