@@ -12,6 +12,8 @@
 | Status | Final |
 | Created | 2026-07-11 |
 | Requires | None |
+| Supersedes | None |
+| Superseded-By | None |
 | Ratification | Foundation-ratified (pre-decentralization) |
 
 ## Abstract
@@ -132,9 +134,9 @@ a paymaster.
 
 ## Reference Implementation and On-Chain Deployment
 
-Sources under `contracts/contracts/passkey/` (accounts, factories, MultiOwnable,
-EntryPointV2, WebAuthn, P256Probe) and `contracts/contracts/` plus
-`contracts/contracts/paymaster/` (the paymasters and EntryPoint). Addresses:
+Sources under `aere-contracts/contracts/passkey/` (accounts, factories, MultiOwnable,
+EntryPointV2, WebAuthn, P256Probe) and `aere-contracts/contracts/` plus
+`aere-contracts/contracts/paymaster/` (the paymasters and EntryPoint). Addresses:
 
 - AereEntryPoint `0x19773ba45287A64B05d0BCBD59D1371BF51Bd5D2`
 - AereEntryPointV2 `0x8D6f40598d552fF0Cb358b6012cF4227B86aF770`
@@ -152,4 +154,3 @@ activation (unix 1780220351, block 2,106,597).
 ## Copyright
 
 Released to the public domain (CC0). No rights reserved.
-</content>

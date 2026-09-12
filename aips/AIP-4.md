@@ -14,6 +14,8 @@
 | Status | Final |
 | Created | 2026-07-11 |
 | Requires | None |
+| Supersedes | None |
+| Superseded-By | None |
 | Ratification | Foundation-ratified (pre-decentralization) |
 
 ## Abstract
@@ -65,12 +67,12 @@ pure Solidity are `view`-only until a native precompile exists (see below).
 
 Validation vectors used, as repo fixtures:
 
-- Falcon-512: `contracts/test/falcon512_kat0.json` (official NIST KAT).
-- Falcon-1024: `contracts/test/falcon1024_kat0.json` (official round-3 KAT).
-- XMSS: `contracts/test/fixtures/xmss-sha2_10_256-kat.json` (xmss-reference vectors).
-- ML-DSA-44: `contracts/test/fixtures/mldsa44-acvp-tg8.json` (NIST ACVP
+- Falcon-512: `aere-contracts/test/falcon512_kat0.json` (official NIST KAT).
+- Falcon-1024: `aere-contracts/test/falcon1024_kat0.json` (official round-3 KAT).
+- XMSS: `aere-contracts/test/fixtures/xmss-sha2_10_256-kat.json` (xmss-reference vectors).
+- ML-DSA-44: `aere-contracts/test/fixtures/mldsa44-acvp-tg8.json` (NIST ACVP
   ML-DSA-sigVer, 15/15 cases reproduce NIST's expected results).
-- SPHINCS+/SLH-DSA: `contracts/test/fixtures/sphincs-sha2-128s-acvp-tg31.json`
+- SPHINCS+/SLH-DSA: `aere-contracts/test/fixtures/sphincs-sha2-128s-acvp-tg31.json`
   (NIST ACVP SLH-DSA-sigVer, 14/14 cases reproduce NIST's expected results).
 
 ### Account-layer primitives (live on chain 2800)
@@ -101,6 +103,7 @@ precompiles activated at block 9,189,161 (2026-07-12), and places Falcon deeper
 in its stack than AERE does, inside its own state proofs. That prior art, with
 sources and dates, is set out in
 `aere-research/research/pqc-onchain-verification.md`, Section 8.
+
 
 ## Rationale
 
@@ -188,7 +191,7 @@ Further honest caveats:
 
 ## Reference Implementation and On-Chain Deployment
 
-Verifier sources are under `contracts/contracts/` (glob for the PQC, Falcon,
+Verifier sources are under `aere-contracts/contracts/` (glob for the PQC, Falcon,
 XMSS, ML-DSA, and SPHINCS verifiers). All addresses in the tables above are copied
 verbatim from `sdk-js/src/addresses.ts`. Each verifier is live and answerable via
 `eth_call` on `https://rpc.aere.network` (chain ID 2800): official vectors return
@@ -199,4 +202,3 @@ under the EIP-7825 cap.
 ## Copyright
 
 Released to the public domain (CC0). No rights reserved.
-</content>

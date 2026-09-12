@@ -12,6 +12,8 @@
 | Status | Final |
 | Created | 2026-07-11 |
 | Requires | 2 |
+| Supersedes | None |
+| Superseded-By | None |
 | Ratification | Foundation-ratified (pre-decentralization) |
 
 ## Abstract
@@ -40,7 +42,7 @@ point of trust or a point of failure.
 ### AereSink (immutable three-bucket router)
 
 Address `0x69581B86A48161b067Ff4E01544780625B231676`. Source
-`contracts/contracts/sink/AereSink.sol`.
+`aere-contracts/contracts/sink/AereSink.sol`.
 
 Fee-source contracts call `flush(token, amount)` after approving the sink. The
 sink splits the amount into three buckets by immutable basis points that MUST sum
@@ -67,7 +69,7 @@ router means redeploying and rewiring fee sources, not mutating this contract.
 ### sAERE (ERC-4626 receipt token)
 
 Address `0xA2125bE9C6fd4196D9F94757Df18B3a2A5e650b0`. Source
-`contracts/contracts/staking/sAERE.sol`.
+`aere-contracts/contracts/staking/sAERE.sol`.
 
 sAERE is a standard ERC-4626 vault: deposit WAERE, receive sAERE shares. The
 WAERE-per-sAERE rate rises as the staker-yield bucket arrives. Two hardening
@@ -131,8 +133,8 @@ not change existing contracts. Fee sources opt in by calling `flush`.
 
 ## Reference Implementation and On-Chain Deployment
 
-- `contracts/contracts/sink/AereSink.sol` -> `0x69581B86A48161b067Ff4E01544780625B231676`
-- `contracts/contracts/staking/sAERE.sol` -> `0xA2125bE9C6fd4196D9F94757Df18B3a2A5e650b0`
+- `aere-contracts/contracts/sink/AereSink.sol` -> `0x69581B86A48161b067Ff4E01544780625B231676`
+- `aere-contracts/contracts/staking/sAERE.sol` -> `0xA2125bE9C6fd4196D9F94757Df18B3a2A5e650b0`
 - Burn destination: AereFeeBurnVault `0x696afDF4f814e6Fd6aa45CE14C498ed9375fB2c6` (AIP-2)
 - Base token: WAERE `0x7e84d7d66d5da4cfE46Da67CDEeB05B323e1f5e8`
 - Deploy script: `contracts/deploy/deploy-saere-sink-stack.js` (splits 1500/4000/4500)
@@ -144,4 +146,3 @@ is readable on-chain via `AereSink.BURN_BPS()`, `BUYBACK_BPS()`, and
 ## Copyright
 
 Released to the public domain (CC0). No rights reserved.
-</content>

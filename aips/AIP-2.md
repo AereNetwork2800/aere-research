@@ -48,7 +48,7 @@ third-party explorer or analyst against the whitepaper.
   anyone, which forwards its native balance to `address(0)` (QBFT Besu permits a
   send to the zero address, after which the value is unreachable). Counters
   `totalBurnedAERE` and `totalSentToZero` make the burn queryable in O(1).
-  Source: `contracts/contracts/AereFeeBurnVault.sol`.
+  Source: `aere-contracts/contracts/AereFeeBurnVault.sol`.
 
 - **AereCoinbaseSplitter** at `0xb4b0eCe9011613A5b84248a9B42a0f309E6F01Ec`. The
   routing contract. A validator or its forwarder daemon calls
@@ -57,11 +57,11 @@ third-party explorer or analyst against the whitepaper.
   burnBps / 10000`, forwards `burnAmount` to AereFeeBurnVault via its `burn()`
   entrypoint, and returns the remainder to the validator address. It maintains
   lifetime counters `totalBurned` and `totalDistributed` and per-caller
-  attributions. Source: `contracts/contracts/AereCoinbaseSplitter.sol`.
+  attributions. Source: `aere-contracts/contracts/AereCoinbaseSplitter.sol`.
 
 - **AereCoinbaseSplitterV2** at `0x8C1A48eFA57b66fEE743A00E3899c29ad3Fd27b4`. The
   current canonical splitter. Source:
-  `contracts/contracts/AereCoinbaseSplitterV2.sol`.
+  `aere-contracts/contracts/AereCoinbaseSplitterV2.sol`.
 
 ### Parameters
 
@@ -116,9 +116,9 @@ reentrancy-guarded, and the burn vault has no withdraw path or admin. The
 
 ## Reference Implementation and On-Chain Deployment
 
-- `contracts/contracts/AereCoinbaseSplitter.sol` -> `0xb4b0eCe9011613A5b84248a9B42a0f309E6F01Ec`
-- `contracts/contracts/AereCoinbaseSplitterV2.sol` -> `0x8C1A48eFA57b66fEE743A00E3899c29ad3Fd27b4`
-- `contracts/contracts/AereFeeBurnVault.sol` -> `0x696afDF4f814e6Fd6aa45CE14C498ed9375fB2c6`
+- `aere-contracts/contracts/AereCoinbaseSplitter.sol` -> `0xb4b0eCe9011613A5b84248a9B42a0f309E6F01Ec`
+- `aere-contracts/contracts/AereCoinbaseSplitterV2.sol` -> `0x8C1A48eFA57b66fEE743A00E3899c29ad3Fd27b4`
+- `aere-contracts/contracts/AereFeeBurnVault.sol` -> `0x696afDF4f814e6Fd6aa45CE14C498ed9375fB2c6`
 - Related extra-burn bucket: AereSink `0x69581B86A48161b067Ff4E01544780625B231676` (AIP-5)
 
 All addresses copied verbatim from `sdk-js/src/addresses.ts`. Live cumulative
