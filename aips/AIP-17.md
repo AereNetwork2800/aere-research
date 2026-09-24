@@ -106,9 +106,7 @@ straight past the floor block with no rejection). The corresponding weakness is
 the same fact stated from the other side: because the floor is not
 consensus-enforced, a validator running without the flag would produce blocks
 with a sub-Gwei base fee and no one would reject them. Consistency depends on
-operational rollout to all validators, not on consensus. All seven validators are
-Foundation-operated (AIP-9), so today that is an operational guarantee under one
-operator.
+operational rollout to all validators, not on consensus. All validators (seven at the Created date, ten since 2026-09-11) are Foundation-operated (AIP-9), so today that is an operational guarantee under one operator.
 
 **Open question, honestly flagged.** Where the EIP-1559 base fee ultimately goes
 on chain 2800 is **not fully resolved**. Measurement on block 10,487,561 (one

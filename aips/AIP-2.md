@@ -103,8 +103,7 @@ semantics, gas accounting, or the EVM ruleset.
 The honest limitation of this design is that the burn is **cooperative, not
 protocol-enforced**. Nothing at the consensus layer compels a validator to route
 its coinbase through the splitter. A validator that keeps its full coinbase simply
-does not burn. Today the network runs seven validators under a single operator
-(the Foundation), so in practice the burn depends on Foundation-operated
+does not burn. At the time of writing the network ran seven validators under a single operator (the Foundation; ten since 2026-09-11, still one operator), so in practice the burn depends on Foundation-operated
 infrastructure calling the splitter, not on a trustless rule. As the validator
 set decentralizes, making the burn a credible network-wide property will require
 either social/economic commitment from validators or a future Core AIP that moves

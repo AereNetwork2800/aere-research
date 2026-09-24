@@ -126,8 +126,7 @@ block height, for wall-clock math.
 
 ## Security Considerations
 
-Reducing the block period narrows the timing margin for each consensus round. With
-the current seven validators under a single operator this is low-risk because
+Reducing the block period narrows the timing margin for each consensus round. With the seven validators of the time (ten since 2026-09-11) under a single operator this is low-risk because
 network latency between the nodes is small and predictable, and QBFT finalizes
 within the round among a small set. The honest caveats:
 
