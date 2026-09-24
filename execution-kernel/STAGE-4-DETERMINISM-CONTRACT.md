@@ -1,5 +1,7 @@
 # Execution Kernel, Stage 4: parallel execution under the MachineInterface
 
+> **Note added 2026-09-24.** The measurement below that `AERE_BLOCKSTM` is unset on all nine validators was true when this document was written. Since 2026-09-05 the Block-STM processor is switched on on all nine Besu-derived mainnet validators (the tenth validator, since 2026-09-11, runs the second client), as the whitepaper records.
+
 Stage 4 lets Block-STM optimistic parallel execution enter the kernel, but through the
 MachineInterface seam of Stage 1, never beside it. The value is not the speedup, which is
 capacity and not throughput while blocks are empty. The value is a single guarantee, stated as a

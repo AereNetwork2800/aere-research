@@ -1,5 +1,7 @@
 # AERE Parallel Execution: Block-STM Executor and On-Chain Hint Registry
 
+> **Note added 2026-09-24.** Validator-set figures in this document (seven validators, or nine) describe the set on the date it was written. Since 2026-09-11 chain 2800 has ten validators (f=3, commit quorum 7 of 10), all still operated by the Foundation, one of them running the second, Nethermind-derived client. The live set and its quorum are at https://aere.network/docs/network/consensus.
+
 Technical specification. Chain 2800 (AERE Network mainnet).
 
 Grounding: `parallel-executor/` (Rust), `rollup-sequencer/src/blockstm/` (TypeScript),

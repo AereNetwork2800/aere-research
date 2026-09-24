@@ -1,5 +1,7 @@
 # AERE Network: Zero-Knowledge Verification Stack
 
+> **Note added 2026-09-24.** Validator-set figures in this document (seven validators, or nine) describe the set on the date it was written. Since 2026-09-11 chain 2800 has ten validators (f=3, commit quorum 7 of 10), all still operated by the Foundation, one of them running the second, Nethermind-derived client. The live set and its quorum are at https://aere.network/docs/network/consensus.
+
 **Chain:** AERE Network mainnet, chain ID 2800 (Hyperledger Besu QBFT).
 **Status date:** 2026-08-01. Every on-chain figure below was re-read from `https://rpc.aere.network` at head block 11,810,041 on that date.
 **Source of truth for addresses:** `sdk-js/src/addresses.ts`. Contract source: `contracts/contracts/`.
