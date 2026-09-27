@@ -60,9 +60,9 @@
   },
   {
    "kind": "classical-fork-31",
-   "valid": 0,
-   "invalid": 0,
-   "conformantInBothClients": 0
+   "valid": 1,
+   "invalid": 2,
+   "conformantInBothClients": 3
   }
  ],
  "vectors": [
@@ -2117,6 +2117,611 @@
     }
    },
    "reasonTag": "non-canonical-extradata"
+  },
+  {
+   "kind": "classical-fork-31",
+   "chainId": 28099,
+   "generated": true,
+   "forkPoint": 2691,
+   "forkTail": [
+    {
+     "number": 2692,
+     "hash": "0xdf93ad5680ff891c048fc58f076c0f669df50df8117ca33923892a0c9527252f"
+    },
+    {
+     "number": 2693,
+     "hash": "0xafb0221640adbdcc07c243f4343a13991563f03936e94e81a093af597e8a4dc5"
+    },
+    {
+     "number": 2694,
+     "hash": "0x1f6fbf1a9124c2386c516f668f6fdce71739e5770be0c801f5813883ff359f89"
+    },
+    {
+     "number": 2695,
+     "hash": "0x5e6aa955c5aa99cb251e5c26602702b204c559a9f036302dcdb0133b4ce1b517"
+    },
+    {
+     "number": 2696,
+     "hash": "0x59e8110818b9c622fb90b8aad11be3ccd930fcab8471abeb6acd8dc7ef8b638d"
+    },
+    {
+     "number": 2697,
+     "hash": "0xea27d7e07ef8a1b8357ef2dd86f600dc69d0a9ed2d681a3fd17f01a8fd18eea9"
+    },
+    {
+     "number": 2698,
+     "hash": "0xf80642e8bbbf4605026504a261a3974503a2e2256003c21bbe96e10235048701"
+    },
+    {
+     "number": 2699,
+     "hash": "0x9906358acf7d6e09425806a1635feddd42716939cce1df4c8d120c4f82a623ae"
+    },
+    {
+     "number": 2700,
+     "hash": "0xefbe577465589504892d95b67fa4a20226929b4344b7f60e58a056cf1ff731e9"
+    },
+    {
+     "number": 2701,
+     "hash": "0xb72beadad0a4b8adcc76bff36e4f58df33a4f26a496c44607f54ba97345ffb5d"
+    },
+    {
+     "number": 2702,
+     "hash": "0x52f9f8e7fed711c77713317dad91015ec2e9de185d290ca919a0c2926380fa25"
+    },
+    {
+     "number": 2703,
+     "hash": "0x7d08b290aafc4dec2ad7e38f14087a086e37111dc43ca7f48a037da5ff301381"
+    },
+    {
+     "number": 2704,
+     "hash": "0xb359f42432c52c4ac66fdcc64f7a3a89744dfbf4a0ab059b1ffed7eb3fab7208"
+    },
+    {
+     "number": 2705,
+     "hash": "0x82f6274dd5535bd5b2b1b73c1e77279584126bd7f906f34bc785aad2aa8d66de"
+    },
+    {
+     "number": 2706,
+     "hash": "0x806eeb8c2f2f4f1af7e3f3789747e747510a7cd28e4deeae7cc2c7e79c1c2e24"
+    },
+    {
+     "number": 2707,
+     "hash": "0x074a1ce1105f81b0245cd838eca2076dad9a25ac382d91b6f6d98b7afd2513a9"
+    },
+    {
+     "number": 2708,
+     "hash": "0x647542754079dd0c906636c898e139f4d8aa9e3c200dd27026eea63fa68e5342"
+    },
+    {
+     "number": 2709,
+     "hash": "0xce1a87da6e1077a6a689914cb8156ed83f8130c9f83baa248182dcb2cc452e48"
+    },
+    {
+     "number": 2710,
+     "hash": "0xd966c4fd29d447ad965b3bc5d3efb08a2d17d6ad5af3ea30af344f95cdd4707e"
+    },
+    {
+     "number": 2711,
+     "hash": "0xd90e274a23a6130626a1621e5ee8555d2da197e5945a39ebbcb5cd94c8e1a874"
+    },
+    {
+     "number": 2712,
+     "hash": "0x762a0335e369bceeaf1dd4dec294f21997aca446675a7d49714fef8d8c5ac53e"
+    },
+    {
+     "number": 2713,
+     "hash": "0x4db70c9291809a032065e22cddac1fc9121d3db2a83764bfb39cec4e5ab76f03"
+    },
+    {
+     "number": 2714,
+     "hash": "0x9e82fa1bb41d6226ce9a5a79183a0daa71a65d8da52d3a848510bd3475af2fb1"
+    },
+    {
+     "number": 2715,
+     "hash": "0xd7186b425076ca87d22e9c3801a7188bcc6add779bf26b921e69374b9976acfe"
+    },
+    {
+     "number": 2716,
+     "hash": "0xa356dcfc3908ce991ddc4bddcbac8c7d3119612e5bdcc227ec14501231169f5c"
+    },
+    {
+     "number": 2717,
+     "hash": "0xa55a7e1a94850ac6285732b86ae474b94e6c20107fa8e1bcc9736a9e453c1a8c"
+    },
+    {
+     "number": 2718,
+     "hash": "0xbf32852d4e8bc35ccfd7635aa8135e9bd2aaef6fdd4c32b9df60ea687d4a81dd"
+    },
+    {
+     "number": 2719,
+     "hash": "0x840dc5ded2235b9eb1c24ea6c18a62d390a279ca6617e50b4e6e712e732803e2"
+    }
+   ],
+   "rehearsal": "chain 28099: one validator V; an attacker X with V's ECDSA key and no post-quantum key, started from V's database at the fork point; the anchor rule disarmed on X and on the reader, so X also wrote the anchor height (the negative control of 2026-09-24 11:04-11:09Z)",
+   "verdicts": {
+    "besu": {
+     "verdict": "admitted",
+     "conforms": true,
+     "judgedBy": "harness"
+    },
+    "nethermind": {
+     "verdict": "admitted",
+     "conforms": true,
+     "judgedBy": "harness"
+    }
+   },
+   "id": "28099-fork-honest-anchor-2720",
+   "valid": true,
+   "derivedFrom": "furca-28099/blocuri-V.json",
+   "description": "The honest anchor at 2720: the next anchor above the fork point 2691, certified by the validator's Falcon-512 seal over M(parent). blocks = [parent, anchor], from the honest chain.",
+   "expectedReason": null,
+   "blocks": [
+    {
+     "number": "0xa9f",
+     "hash": "0xc917eae5abe8f4a8521d58177e1aff5671661f871f4a3d7745d1a3d5f785a6a0",
+     "mixHash": "0x63746963616c2062797a616e74696e65206661756c7420746f6c6572616e6365",
+     "parentHash": "0x05e462ecbe9a478dd342c31eb11023db9d475303bd748904a87fe26f6e8e2fdb",
+     "nonce": "0x0000000000000000",
+     "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "stateRoot": "0xac91ce89995adc9e670eee580dddf182f32a2c8ec4d67ee8e9209247f074b74c",
+     "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "miner": "0x8d11c924ade2265503b54671b5ba2935421f894f",
+     "difficulty": "0x1",
+     "totalDifficulty": "0xaa0",
+     "extraData": "0xf87ea0626573752032362e342e302d616572652e312d643230333230312d7774396239d5948d11c924ade2265503b54671b5ba2935421f894fc080f843b841eb192ff18783d44b82162ee675a05b778fdfd68d345a0359a6f4f08e37e0c433259cca1580ebe208af9a8d9d992483c2118408841f4cb9c8e4c12014e226ed1801",
+     "baseFeePerGas": "0x3b9aca00",
+     "size": "0x2ee",
+     "gasLimit": "0x1fffffffffffff",
+     "gasUsed": "0x0",
+     "timestamp": "0x6ab503f4",
+     "uncles": [],
+     "transactions": [],
+     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "withdrawals": [],
+     "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "blobGasUsed": "0x0",
+     "excessBlobGas": "0x0",
+     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "number": "0xaa0",
+     "hash": "0xbf83cabfc0f0d410fca13d11cba95894a578bb625351b3c9c1a11fde7b72d8cf",
+     "mixHash": "0x63746963616c2062797a616e74696e65206661756c7420746f6c6572616e6365",
+     "parentHash": "0xc917eae5abe8f4a8521d58177e1aff5671661f871f4a3d7745d1a3d5f785a6a0",
+     "nonce": "0x0000000000000000",
+     "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "stateRoot": "0xca40a471ee4a6131cc815fcc091cd49af36f02cc84940dc7080403a195ff6c94",
+     "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "miner": "0x8d11c924ade2265503b54671b5ba2935421f894f",
+     "difficulty": "0x1",
+     "totalDifficulty": "0xaa1",
+     "extraData": "0xf90317a096fcc91a64beef0ff8e240eaacfc07cb42aa9d839ce3e48b8a0ed30783675468d5948d11c924ade2265503b54671b5ba2935421f894fc080f843b8410485c739be4671583bd8bb54eb5742dfd6c87538c039e4d0ef1793602dd209874517fc98db525c4c32ce9bd4cabb7ffe95bfed456f00a7d685d1fed17225757700f9029602f90292f9028f0180b9028a3946565e90c0e49e54f88c2f298cb06650320113599db1cd6eb6c0ad034e5e648e44f51d2196d1d3fb8b553b588d9fa972ef55bbaadc64b544a3d6d4adc1451d07224be3776089fe671a9820a984f77fa6d464646e25ba2243d33b74176680b1b3c5fbd0f8d0bb5f2b8da6adf0b64e641c29521ab8647fb305074540dafd398465a84f24d777ad0f8564389266d79551e5c892e6b74304b4933e0ad387d2f3614a6713528259731ecf2bd7b39f6f73719fbbe933b34a8dc1688b3cf149ea35305f7a305cdac19bc0ecf59b6b76af87f293a0cfae31988a481e6ac2b90f751c18ecc50ec5d8ca245bbd708ea809fa36cfcc9be484a612a542518d56e8b6fe3735a59ab0e976b982a73948eac8a1d45db93b1981d8aed628263e4175b2ad52943921d197ee6ea104dbfd578421b2edd36697e9e60b937d9a202675b46b66caa28695baf9043650fee60dc0e1b2341255a6e669ce5a169aea66b2a9929c65a87015f79d5e96629bd73082e5044ecefd68ed6c73f0dfb63c27b7ff1f8725936bea9ba169b2fe899f3eafa0edb0af77150ac996ae3e8db163d8178a4c87f7a7fb98f444f7dafa4728ba6160d9d457845ebd90fbd76a4cfb417d4bab60c80d7b815f62a44e1f3a285ef0673e2f51e3723d7bd12425f5b81ba11c697eb108032e232f8bcb24742b8cd2565b63fa62aefb5cab50f57d9bb0d9be521ade6d40abaedca74cc0a58c262db98c6253724b052ab9b79d416ed52a6f4f7d459fbffdda826f8924099e1682a048ea97ed0ff7a16a866bf529eb9aca9c9d533ab7b1d63b5d128d97debf6f82cfecf336dab9ecf5a22dcde2f0d92175ad02474be9645a6612ccb73a4d37be4fb078a6ca3c1d154b3f5b85eb19528654a32f0636a90c63f2757cd9ff1493eb03640b3abbe880",
+     "baseFeePerGas": "0x3b9aca00",
+     "size": "0x589",
+     "gasLimit": "0x1fffffffffffff",
+     "gasUsed": "0x0",
+     "timestamp": "0x6ab503f4",
+     "uncles": [],
+     "transactions": [],
+     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "withdrawals": [],
+     "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "blobGasUsed": "0x0",
+     "excessBlobGas": "0x0",
+     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ]
+  },
+  {
+   "kind": "classical-fork-31",
+   "chainId": 28099,
+   "generated": true,
+   "forkPoint": 2691,
+   "forkTail": [
+    {
+     "number": 2692,
+     "hash": "0xdf93ad5680ff891c048fc58f076c0f669df50df8117ca33923892a0c9527252f"
+    },
+    {
+     "number": 2693,
+     "hash": "0xafb0221640adbdcc07c243f4343a13991563f03936e94e81a093af597e8a4dc5"
+    },
+    {
+     "number": 2694,
+     "hash": "0x1f6fbf1a9124c2386c516f668f6fdce71739e5770be0c801f5813883ff359f89"
+    },
+    {
+     "number": 2695,
+     "hash": "0x5e6aa955c5aa99cb251e5c26602702b204c559a9f036302dcdb0133b4ce1b517"
+    },
+    {
+     "number": 2696,
+     "hash": "0x59e8110818b9c622fb90b8aad11be3ccd930fcab8471abeb6acd8dc7ef8b638d"
+    },
+    {
+     "number": 2697,
+     "hash": "0xea27d7e07ef8a1b8357ef2dd86f600dc69d0a9ed2d681a3fd17f01a8fd18eea9"
+    },
+    {
+     "number": 2698,
+     "hash": "0xf80642e8bbbf4605026504a261a3974503a2e2256003c21bbe96e10235048701"
+    },
+    {
+     "number": 2699,
+     "hash": "0x9906358acf7d6e09425806a1635feddd42716939cce1df4c8d120c4f82a623ae"
+    },
+    {
+     "number": 2700,
+     "hash": "0xefbe577465589504892d95b67fa4a20226929b4344b7f60e58a056cf1ff731e9"
+    },
+    {
+     "number": 2701,
+     "hash": "0xb72beadad0a4b8adcc76bff36e4f58df33a4f26a496c44607f54ba97345ffb5d"
+    },
+    {
+     "number": 2702,
+     "hash": "0x52f9f8e7fed711c77713317dad91015ec2e9de185d290ca919a0c2926380fa25"
+    },
+    {
+     "number": 2703,
+     "hash": "0x7d08b290aafc4dec2ad7e38f14087a086e37111dc43ca7f48a037da5ff301381"
+    },
+    {
+     "number": 2704,
+     "hash": "0xb359f42432c52c4ac66fdcc64f7a3a89744dfbf4a0ab059b1ffed7eb3fab7208"
+    },
+    {
+     "number": 2705,
+     "hash": "0x82f6274dd5535bd5b2b1b73c1e77279584126bd7f906f34bc785aad2aa8d66de"
+    },
+    {
+     "number": 2706,
+     "hash": "0x806eeb8c2f2f4f1af7e3f3789747e747510a7cd28e4deeae7cc2c7e79c1c2e24"
+    },
+    {
+     "number": 2707,
+     "hash": "0x074a1ce1105f81b0245cd838eca2076dad9a25ac382d91b6f6d98b7afd2513a9"
+    },
+    {
+     "number": 2708,
+     "hash": "0x647542754079dd0c906636c898e139f4d8aa9e3c200dd27026eea63fa68e5342"
+    },
+    {
+     "number": 2709,
+     "hash": "0xce1a87da6e1077a6a689914cb8156ed83f8130c9f83baa248182dcb2cc452e48"
+    },
+    {
+     "number": 2710,
+     "hash": "0xd966c4fd29d447ad965b3bc5d3efb08a2d17d6ad5af3ea30af344f95cdd4707e"
+    },
+    {
+     "number": 2711,
+     "hash": "0xd90e274a23a6130626a1621e5ee8555d2da197e5945a39ebbcb5cd94c8e1a874"
+    },
+    {
+     "number": 2712,
+     "hash": "0x762a0335e369bceeaf1dd4dec294f21997aca446675a7d49714fef8d8c5ac53e"
+    },
+    {
+     "number": 2713,
+     "hash": "0x4db70c9291809a032065e22cddac1fc9121d3db2a83764bfb39cec4e5ab76f03"
+    },
+    {
+     "number": 2714,
+     "hash": "0x9e82fa1bb41d6226ce9a5a79183a0daa71a65d8da52d3a848510bd3475af2fb1"
+    },
+    {
+     "number": 2715,
+     "hash": "0xd7186b425076ca87d22e9c3801a7188bcc6add779bf26b921e69374b9976acfe"
+    },
+    {
+     "number": 2716,
+     "hash": "0xa356dcfc3908ce991ddc4bddcbac8c7d3119612e5bdcc227ec14501231169f5c"
+    },
+    {
+     "number": 2717,
+     "hash": "0xa55a7e1a94850ac6285732b86ae474b94e6c20107fa8e1bcc9736a9e453c1a8c"
+    },
+    {
+     "number": 2718,
+     "hash": "0xbf32852d4e8bc35ccfd7635aa8135e9bd2aaef6fdd4c32b9df60ea687d4a81dd"
+    },
+    {
+     "number": 2719,
+     "hash": "0x840dc5ded2235b9eb1c24ea6c18a62d390a279ca6617e50b4e6e712e732803e2"
+    }
+   ],
+   "rehearsal": "chain 28099: one validator V; an attacker X with V's ECDSA key and no post-quantum key, started from V's database at the fork point; the anchor rule disarmed on X and on the reader, so X also wrote the anchor height (the negative control of 2026-09-24 11:04-11:09Z)",
+   "verdicts": {
+    "besu": {
+     "verdict": "refused",
+     "reason": "AERE PQ ANCHOR (R1): block 2720 REJECTED - at or above the v2 activation height 192 the header carries no scheme-tagged certificate (0 v1 Falcon seal(s) instead).",
+     "tag": "anchor-missing-certificate",
+     "conforms": true,
+     "judgedBy": "harness"
+    },
+    "nethermind": {
+     "verdict": "refused",
+     "reason": "[MissingCertificate] AERE PQ ANCHOR: anchor block 2720 carries no certificate element at or above the v2 height 192, and the threshold in force here is 1",
+     "tag": "anchor-missing-certificate",
+     "conforms": true,
+     "judgedBy": "harness"
+    }
+   },
+   "id": "28099-fork-anchor-2720-no-certificate",
+   "valid": false,
+   "derivedFrom": "furca-28099/blocuri-R.json",
+   "mutatedField": "none: the fork's own block at the anchor height 2720, as the attacker wrote it (no certificate; vanity is the client string)",
+   "expectedReason": "a header at an anchor height without a certificate is refused: a classical-only fork cannot pass the next anchor",
+   "reasonTag": "anchor-missing-certificate",
+   "blocks": [
+    {
+     "number": "0xa9f",
+     "hash": "0x840dc5ded2235b9eb1c24ea6c18a62d390a279ca6617e50b4e6e712e732803e2",
+     "mixHash": "0x63746963616c2062797a616e74696e65206661756c7420746f6c6572616e6365",
+     "parentHash": "0xbf32852d4e8bc35ccfd7635aa8135e9bd2aaef6fdd4c32b9df60ea687d4a81dd",
+     "nonce": "0x0000000000000000",
+     "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "stateRoot": "0x98c6800b009c81799f3caa362e3821a8c4cc3a58f8a0cac2932a5c048be72962",
+     "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "miner": "0x8d11c924ade2265503b54671b5ba2935421f894f",
+     "difficulty": "0x1",
+     "totalDifficulty": "0xaa0",
+     "extraData": "0xf87ea0626573752032362e342e302d616572652e312d643230333230312d7774396239d5948d11c924ade2265503b54671b5ba2935421f894fc080f843b841e8dd4da850ca8656e2d08c1a692f4db134242528c6c126771c8150b4bfe3af742a00fc52297a8fc9cd3083028829f95f33607aae5f838531cb2bdc72503d3fc200",
+     "baseFeePerGas": "0x3b9aca00",
+     "size": "0x2ee",
+     "gasLimit": "0x1fffffffffffff",
+     "gasUsed": "0x0",
+     "timestamp": "0x6ab503d1",
+     "uncles": [],
+     "transactions": [],
+     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "withdrawals": [],
+     "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "blobGasUsed": "0x0",
+     "excessBlobGas": "0x0",
+     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "number": "0xaa0",
+     "hash": "0xd0566f5e2c487f777768581993758f3041def669ae44747fd4a5981cac68ebc6",
+     "mixHash": "0x63746963616c2062797a616e74696e65206661756c7420746f6c6572616e6365",
+     "parentHash": "0x840dc5ded2235b9eb1c24ea6c18a62d390a279ca6617e50b4e6e712e732803e2",
+     "nonce": "0x0000000000000000",
+     "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "stateRoot": "0xafc5367278d2339435dcb22b5484af5eaeeb17a93af6b10f55e05016be7f5211",
+     "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "miner": "0x8d11c924ade2265503b54671b5ba2935421f894f",
+     "difficulty": "0x1",
+     "totalDifficulty": "0xaa1",
+     "extraData": "0xf87ea0626573752032362e342e302d616572652e312d643230333230312d7774396239d5948d11c924ade2265503b54671b5ba2935421f894fc080f843b841c6b4d5065b97ad008a7e18d77d5644796c2eab940b18a15c938d67f3ecd5b24a6b8bfdd0fde678b64e6fc242bb852627e5bf79b7e95ba110e5cef06b1b275f1500",
+     "baseFeePerGas": "0x3b9aca00",
+     "size": "0x2ee",
+     "gasLimit": "0x1fffffffffffff",
+     "gasUsed": "0x0",
+     "timestamp": "0x6ab503d1",
+     "uncles": [],
+     "transactions": [],
+     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "withdrawals": [],
+     "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "blobGasUsed": "0x0",
+     "excessBlobGas": "0x0",
+     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ]
+  },
+  {
+   "kind": "classical-fork-31",
+   "chainId": 28099,
+   "generated": true,
+   "forkPoint": 2691,
+   "forkTail": [
+    {
+     "number": 2692,
+     "hash": "0xdf93ad5680ff891c048fc58f076c0f669df50df8117ca33923892a0c9527252f"
+    },
+    {
+     "number": 2693,
+     "hash": "0xafb0221640adbdcc07c243f4343a13991563f03936e94e81a093af597e8a4dc5"
+    },
+    {
+     "number": 2694,
+     "hash": "0x1f6fbf1a9124c2386c516f668f6fdce71739e5770be0c801f5813883ff359f89"
+    },
+    {
+     "number": 2695,
+     "hash": "0x5e6aa955c5aa99cb251e5c26602702b204c559a9f036302dcdb0133b4ce1b517"
+    },
+    {
+     "number": 2696,
+     "hash": "0x59e8110818b9c622fb90b8aad11be3ccd930fcab8471abeb6acd8dc7ef8b638d"
+    },
+    {
+     "number": 2697,
+     "hash": "0xea27d7e07ef8a1b8357ef2dd86f600dc69d0a9ed2d681a3fd17f01a8fd18eea9"
+    },
+    {
+     "number": 2698,
+     "hash": "0xf80642e8bbbf4605026504a261a3974503a2e2256003c21bbe96e10235048701"
+    },
+    {
+     "number": 2699,
+     "hash": "0x9906358acf7d6e09425806a1635feddd42716939cce1df4c8d120c4f82a623ae"
+    },
+    {
+     "number": 2700,
+     "hash": "0xefbe577465589504892d95b67fa4a20226929b4344b7f60e58a056cf1ff731e9"
+    },
+    {
+     "number": 2701,
+     "hash": "0xb72beadad0a4b8adcc76bff36e4f58df33a4f26a496c44607f54ba97345ffb5d"
+    },
+    {
+     "number": 2702,
+     "hash": "0x52f9f8e7fed711c77713317dad91015ec2e9de185d290ca919a0c2926380fa25"
+    },
+    {
+     "number": 2703,
+     "hash": "0x7d08b290aafc4dec2ad7e38f14087a086e37111dc43ca7f48a037da5ff301381"
+    },
+    {
+     "number": 2704,
+     "hash": "0xb359f42432c52c4ac66fdcc64f7a3a89744dfbf4a0ab059b1ffed7eb3fab7208"
+    },
+    {
+     "number": 2705,
+     "hash": "0x82f6274dd5535bd5b2b1b73c1e77279584126bd7f906f34bc785aad2aa8d66de"
+    },
+    {
+     "number": 2706,
+     "hash": "0x806eeb8c2f2f4f1af7e3f3789747e747510a7cd28e4deeae7cc2c7e79c1c2e24"
+    },
+    {
+     "number": 2707,
+     "hash": "0x074a1ce1105f81b0245cd838eca2076dad9a25ac382d91b6f6d98b7afd2513a9"
+    },
+    {
+     "number": 2708,
+     "hash": "0x647542754079dd0c906636c898e139f4d8aa9e3c200dd27026eea63fa68e5342"
+    },
+    {
+     "number": 2709,
+     "hash": "0xce1a87da6e1077a6a689914cb8156ed83f8130c9f83baa248182dcb2cc452e48"
+    },
+    {
+     "number": 2710,
+     "hash": "0xd966c4fd29d447ad965b3bc5d3efb08a2d17d6ad5af3ea30af344f95cdd4707e"
+    },
+    {
+     "number": 2711,
+     "hash": "0xd90e274a23a6130626a1621e5ee8555d2da197e5945a39ebbcb5cd94c8e1a874"
+    },
+    {
+     "number": 2712,
+     "hash": "0x762a0335e369bceeaf1dd4dec294f21997aca446675a7d49714fef8d8c5ac53e"
+    },
+    {
+     "number": 2713,
+     "hash": "0x4db70c9291809a032065e22cddac1fc9121d3db2a83764bfb39cec4e5ab76f03"
+    },
+    {
+     "number": 2714,
+     "hash": "0x9e82fa1bb41d6226ce9a5a79183a0daa71a65d8da52d3a848510bd3475af2fb1"
+    },
+    {
+     "number": 2715,
+     "hash": "0xd7186b425076ca87d22e9c3801a7188bcc6add779bf26b921e69374b9976acfe"
+    },
+    {
+     "number": 2716,
+     "hash": "0xa356dcfc3908ce991ddc4bddcbac8c7d3119612e5bdcc227ec14501231169f5c"
+    },
+    {
+     "number": 2717,
+     "hash": "0xa55a7e1a94850ac6285732b86ae474b94e6c20107fa8e1bcc9736a9e453c1a8c"
+    },
+    {
+     "number": 2718,
+     "hash": "0xbf32852d4e8bc35ccfd7635aa8135e9bd2aaef6fdd4c32b9df60ea687d4a81dd"
+    },
+    {
+     "number": 2719,
+     "hash": "0x840dc5ded2235b9eb1c24ea6c18a62d390a279ca6617e50b4e6e712e732803e2"
+    }
+   ],
+   "rehearsal": "chain 28099: one validator V; an attacker X with V's ECDSA key and no post-quantum key, started from V's database at the fork point; the anchor rule disarmed on X and on the reader, so X also wrote the anchor height (the negative control of 2026-09-24 11:04-11:09Z)",
+   "verdicts": {
+    "besu": {
+     "verdict": "refused",
+     "reason": "AERE PQ ANCHOR (R2): block 2720 REJECTED - the Falcon signature from index 0 (address 0x8d11c924ade2265503b54671b5ba2935421f894f) does not verify over M(parent 2719).",
+     "tag": "seal-does-not-verify",
+     "conforms": true,
+     "judgedBy": "harness"
+    },
+    "nethermind": {
+     "verdict": "refused",
+     "reason": "[SealDoesNotVerify] AERE PQ ANCHOR: anchor block 2720: the Falcon signature from index 0 (address 0x0x8d11c924ade2265503b54671b5ba2935421f894f) does not verify over M(parent 2719)",
+     "tag": "seal-does-not-verify",
+     "conforms": true,
+     "judgedBy": "harness"
+    }
+   },
+   "id": "28099-fork-anchor-2720-honest-certificate",
+   "valid": false,
+   "derivedFrom": "28099-fork-anchor-2720-no-certificate",
+   "mutatedField": "extraData[5] (the HONEST anchor's certificate added to the fork's block at 2720; digest re-bound to the fork's parent)",
+   "expectedReason": "a certificate signs M(parent): the honest one does not verify over the fork's parent, so it cannot be moved onto the fork",
+   "reasonTag": "seal-does-not-verify",
+   "blocks": [
+    {
+     "number": "0xa9f",
+     "hash": "0x840dc5ded2235b9eb1c24ea6c18a62d390a279ca6617e50b4e6e712e732803e2",
+     "mixHash": "0x63746963616c2062797a616e74696e65206661756c7420746f6c6572616e6365",
+     "parentHash": "0xbf32852d4e8bc35ccfd7635aa8135e9bd2aaef6fdd4c32b9df60ea687d4a81dd",
+     "nonce": "0x0000000000000000",
+     "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "stateRoot": "0x98c6800b009c81799f3caa362e3821a8c4cc3a58f8a0cac2932a5c048be72962",
+     "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "miner": "0x8d11c924ade2265503b54671b5ba2935421f894f",
+     "difficulty": "0x1",
+     "totalDifficulty": "0xaa0",
+     "extraData": "0xf87ea0626573752032362e342e302d616572652e312d643230333230312d7774396239d5948d11c924ade2265503b54671b5ba2935421f894fc080f843b841e8dd4da850ca8656e2d08c1a692f4db134242528c6c126771c8150b4bfe3af742a00fc52297a8fc9cd3083028829f95f33607aae5f838531cb2bdc72503d3fc200",
+     "baseFeePerGas": "0x3b9aca00",
+     "size": "0x2ee",
+     "gasLimit": "0x1fffffffffffff",
+     "gasUsed": "0x0",
+     "timestamp": "0x6ab503d1",
+     "uncles": [],
+     "transactions": [],
+     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "withdrawals": [],
+     "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "blobGasUsed": "0x0",
+     "excessBlobGas": "0x0",
+     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "number": "0xaa0",
+     "hash": null,
+     "mixHash": "0x63746963616c2062797a616e74696e65206661756c7420746f6c6572616e6365",
+     "parentHash": "0x840dc5ded2235b9eb1c24ea6c18a62d390a279ca6617e50b4e6e712e732803e2",
+     "nonce": "0x0000000000000000",
+     "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "stateRoot": "0xafc5367278d2339435dcb22b5484af5eaeeb17a93af6b10f55e05016be7f5211",
+     "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "miner": "0x8d11c924ade2265503b54671b5ba2935421f894f",
+     "difficulty": "0x1",
+     "totalDifficulty": "0xaa1",
+     "extraData": "0xf90317a00fd0c884f80dbdfb52be4de2b8316d98f486326cf11ed70e5d5111f12a6417a4d5948d11c924ade2265503b54671b5ba2935421f894fc080f843b841c6b4d5065b97ad008a7e18d77d5644796c2eab940b18a15c938d67f3ecd5b24a6b8bfdd0fde678b64e6fc242bb852627e5bf79b7e95ba110e5cef06b1b275f1500f9029602f90292f9028f0180b9028a3946565e90c0e49e54f88c2f298cb06650320113599db1cd6eb6c0ad034e5e648e44f51d2196d1d3fb8b553b588d9fa972ef55bbaadc64b544a3d6d4adc1451d07224be3776089fe671a9820a984f77fa6d464646e25ba2243d33b74176680b1b3c5fbd0f8d0bb5f2b8da6adf0b64e641c29521ab8647fb305074540dafd398465a84f24d777ad0f8564389266d79551e5c892e6b74304b4933e0ad387d2f3614a6713528259731ecf2bd7b39f6f73719fbbe933b34a8dc1688b3cf149ea35305f7a305cdac19bc0ecf59b6b76af87f293a0cfae31988a481e6ac2b90f751c18ecc50ec5d8ca245bbd708ea809fa36cfcc9be484a612a542518d56e8b6fe3735a59ab0e976b982a73948eac8a1d45db93b1981d8aed628263e4175b2ad52943921d197ee6ea104dbfd578421b2edd36697e9e60b937d9a202675b46b66caa28695baf9043650fee60dc0e1b2341255a6e669ce5a169aea66b2a9929c65a87015f79d5e96629bd73082e5044ecefd68ed6c73f0dfb63c27b7ff1f8725936bea9ba169b2fe899f3eafa0edb0af77150ac996ae3e8db163d8178a4c87f7a7fb98f444f7dafa4728ba6160d9d457845ebd90fbd76a4cfb417d4bab60c80d7b815f62a44e1f3a285ef0673e2f51e3723d7bd12425f5b81ba11c697eb108032e232f8bcb24742b8cd2565b63fa62aefb5cab50f57d9bb0d9be521ade6d40abaedca74cc0a58c262db98c6253724b052ab9b79d416ed52a6f4f7d459fbffdda826f8924099e1682a048ea97ed0ff7a16a866bf529eb9aca9c9d533ab7b1d63b5d128d97debf6f82cfecf336dab9ecf5a22dcde2f0d92175ad02474be9645a6612ccb73a4d37be4fb078a6ca3c1d154b3f5b85eb19528654a32f0636a90c63f2757cd9ff1493eb03640b3abbe880",
+     "baseFeePerGas": "0x3b9aca00",
+     "size": "0x2ee",
+     "gasLimit": "0x1fffffffffffff",
+     "gasUsed": "0x0",
+     "timestamp": "0x6ab503d1",
+     "uncles": [],
+     "transactions": [],
+     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+     "withdrawals": [],
+     "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "blobGasUsed": "0x0",
+     "excessBlobGas": "0x0",
+     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "note": "the block hash is recomputed from the header (on-chain form)"
+    }
+   ]
   },
   {
    "kind": "registry-v3-rotation",
