@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-compliance-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-compliance",
+  "evidenceHash": "0x20e95ada67c778758b26bd6425863f9a53bb666a98e3fe060eec15866e87cc12",
+  "subject": "org-x",
+  "policy": "pq-ready",
+  "result": "pass",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0xbac39cebdd87825b034b4b25d5e44478b62d9623db62e5110e88e523187c6e32"
+}

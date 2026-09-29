@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-ownership-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-ownership",
+  "assetHash": "0x68eef920516b0af8f874dccb72bcffc6f25cdfad43fcb78417fc1feb6efcd698",
+  "owner": "0xowner",
+  "assetId": "nft-7",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0xd41b5b8eb450e3af02fd575a695258f66469c6e36e628cad9aebd724a38248bd"
+}

@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-payment-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-payment",
+  "txHash": "0x536939ed0e78c5b5d2ee7e26767bbad66290547f9fa1fc6602a1aa95cc61b959",
+  "from": "0xa",
+  "to": "0xb",
+  "amount": "100",
+  "asset": "AERE",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x0e937d67740e2314dfa003848dc46600bf6086d3449097f5eb222665c75a4e32"
+}

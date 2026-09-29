@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-execution-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-execution",
+  "inputHash": "0x582967534d0f909d196b97f9e6921342777aea87b46fa52df165389db1fb8ccf",
+  "outputHash": "0x762069bc07a6e1b5df123a5ae7bd91c10daa04694fbaa17fba0cd6a8dcce8f22",
+  "programSha256": null,
+  "program": "aere-node",
+  "exitCode": 0,
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x06a106c24b5fd8cfc7ed0cee3dc6401c720c394566ad3d7ca899f9640414fc8e"
+}

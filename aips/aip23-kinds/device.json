@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-device-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-device",
+  "attestationHash": "0xaa70e763e0eceecb3f1033c9cc44e05681d741afc05d0479269fe859d523021d",
+  "publicKeyHash": "0xfcab7fcc2b4cffd9bb45003bfc2e468a04ef6f77ca8200a7341f027631584d25",
+  "deviceId": "dev-9",
+  "posture": "secure-boot",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x440956f2ba441931fd5dcfbf808c3a646187bd01c144052d52a3b127dc71659c"
+}

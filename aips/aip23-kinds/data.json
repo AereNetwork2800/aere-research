@@ -1,0 +1,12 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-data-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-data",
+  "sha256": "0x205830ca5b23bbe39ab510cfddc1dff2d9842e38b5fa7b7c48cd4ca7e44f92a1",
+  "name": "report.csv",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x2acbef682084c42c3f8a7bc9fa4370257ff83994ffa92c36e44c556b44d5c8b2"
+}

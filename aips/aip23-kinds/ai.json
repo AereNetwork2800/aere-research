@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-ai-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-ai",
+  "model": {
+   "name": "example-model",
+   "version": "1.0",
+   "weightsSha256": null
+  },
+  "promptHash": "0xbae9264d6d972b80f4fe23b4a22b599a1585c7faa7473232694978240159f3fe",
+  "inputHash": null,
+  "outputHash": "0x761b7ad8ad439b2855fcbb611331c646ef0870b0631247bba3f3025cb6df5a53",
+  "tools": [
+   "search"
+  ],
+  "agentId": "agent-7",
+  "requesterHash": null,
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x496ba1813fe9923be9817a66dc413482103c0eee5166d55e3b8df3fc3a1c60cd"
+}

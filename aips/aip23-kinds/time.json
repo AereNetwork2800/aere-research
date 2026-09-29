@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-time-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-time",
+  "subjectHash": "0xe12e3d24bc08d052711daa489e746297af597599f2726d945c1d6309427b9394",
+  "source": "aere-anchor",
+  "at": "2026-09-26T00:00:00Z",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0xbd803c1eae1875ac755df34e94e9cb20e30c12fe3c02b0c7c4cfe677040ecd31"
+}

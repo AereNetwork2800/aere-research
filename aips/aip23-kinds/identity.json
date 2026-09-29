@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-identity-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-identity",
+  "publicKeyHash": "0xfcab7fcc2b4cffd9bb45003bfc2e468a04ef6f77ca8200a7341f027631584d25",
+  "subjectHash": null,
+  "method": "ml-dsa-65",
+  "subjectId": "agent-1",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x9c609bdaa3f6e7c0b926c2071a18026a6073e92c4344ea537f3ffabcd3a921b9"
+}

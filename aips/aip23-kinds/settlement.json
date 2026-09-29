@@ -1,0 +1,18 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-settlement-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-settlement",
+  "instructionHash": "0xd5ee7e3afb8ac427fe87d3f7acd285363550bff09ff9f617ecc303488b21be61",
+  "txHash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+  "blockHash": "0x3434343434343434343434343434343434343434343434343434343434343434",
+  "chainId": 2800,
+  "from": "0xa",
+  "to": "0xb",
+  "amount": "100",
+  "asset": "AERE",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x19d9b1141c923ed4faf8304daffd5639e813c3b70248ffefc5b8a5e6373d26cf"
+}

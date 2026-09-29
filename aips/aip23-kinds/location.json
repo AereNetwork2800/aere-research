@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-location-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-location",
+  "evidenceHash": "0x20e95ada67c778758b26bd6425863f9a53bb666a98e3fe060eec15866e87cc12",
+  "subject": "srv-eu",
+  "region": "eu-central",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x88d2213cf649be8237cc64cff901e2ad8051473d4aab76ca02a7206dee83ad6c"
+}

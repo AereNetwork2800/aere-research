@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-runtime-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-runtime",
+  "artifactSha256": "0xc73f954a0dcd410afe8d2117ec8a4bef49cf677c60045a5f21acfa2a756ff7d5",
+  "attestedSha256": "0xc73f954a0dcd410afe8d2117ec8a4bef49cf677c60045a5f21acfa2a756ff7d5",
+  "host": "h1",
+  "matches": true,
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0xdcbb527e5475efc0d5ecf518cd19d4ceb3546324d3f59310ffa9f787bbf96c63"
+}

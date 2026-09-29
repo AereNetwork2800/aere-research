@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-provenance-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-provenance",
+  "subjectHash": "0x7fbd7ef36fdd97293aa5b3bcd597146101d3ea9a12b271ed0c88bdca25b63d12",
+  "processHash": "0x3053677e4333a96b20ed76c662bca07fb2e1ce059479170139209356787da09c",
+  "parents": [
+   "0x7624c3381360e030f4172f54c925584354cf3595e793f59311c7ac33a582984f",
+   "0xce1d96bce7b6086cd30375a4523daab06e55630c8405d304eaa5a96d0c6d0545"
+  ],
+  "actor": "build-bot",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x87b2a679d9e8af836c911f87ca8050c9c826c30b011da63ed87cf82146c048c3"
+}
