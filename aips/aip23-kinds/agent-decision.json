@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-agent-decision-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-agent-decision",
+  "policyHash": "0xc7d983a9886a0899bd6f3f09fde526514b0075f8f6abe77a1886405d86048c27",
+  "actionHash": "0x4ed27941710465e1431097592d2426f029306343d7e1172aa581b56b2fcf7cd4",
+  "allowed": true,
+  "reason": "under the limit",
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x80e2d43344c4b23aea1700f9230d5162a7a8768036e5ed4cd5303856fcd5632a"
+}

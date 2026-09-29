@@ -171,6 +171,10 @@ covering anchor post-quantum from the presence of a certificate; it is replaced 
   identity, compliance, runtime, location, device, payment, ownership, time, block, authorization, settlement, provenance, AI; the
   last three before AI were added on 2026-09-28), each with its required fields in `KINDS.json` and one envelope. A `settlement`
   carries its transaction and block as 32-byte hashes as they are, never re-hashed; a `provenance` names a non-empty list of parents.
+- Later on 2026-09-29, a sixteenth kind in the same folder: `agent-decision` (`aere-proof-of-agent-decision`), an AI agent's action
+  judged against a policy named by its hash, allowed or refused and why. Its `actionHash` is the SHA-256 of the canonical JSON of the
+  action (keys sorted at every level), so anyone can recompute it from the action. It is produced by the agents component published
+  the same day in `aere-quantum/agents/`.
 
 ### Measured status (2026-09-27)
 
@@ -194,6 +198,8 @@ covering anchor post-quantum from the presence of a certificate; it is replaced 
 - Each of the fifteen envelopes in `aere-research/aips/aip23-kinds/` is `VALID` with the reference verifier offline (form and
   integrity pass; signature and finality are `ABSENT`). The folder is written from one source, and a copy altered, a foreign file,
   a kind without its description or a vector whose statement no longer hashes to its `statementHash` stops the publication.
+- With `agent-decision` added later that day, the folder holds sixteen envelopes, each `VALID` with the reference verifier offline
+  (measured with `verify-proof.mjs` on each of the sixteen files, 16 of 16).
 
 ### Adoption path
 

@@ -515,6 +515,42 @@
    ],
    "attests": "an AI action: which model and version, which prompt, input and output (digests), which tools, which agent, who asked",
    "vector": "ai.json"
+  },
+  {
+   "kind": "agent-decision",
+   "statementKind": "aere-proof-of-agent-decision",
+   "envelopeKind": "aere-proof-of-agent-decision-attestation",
+   "fields": [
+    {
+     "name": "policyHash",
+     "type": "hash",
+     "note": "the hash of the agent policy in its normal form (0x + 64 hex)"
+    },
+    {
+     "name": "actionHash",
+     "type": "digest",
+     "note": "SHA-256 of the canonical JSON of the action (keys sorted at every level), 0x + 64 hex"
+    },
+    {
+     "name": "allowed",
+     "type": "plain",
+     "note": "boolean"
+    },
+    {
+     "name": "reason",
+     "type": "plain",
+     "note": "why the policy allowed or refused it, in English"
+    }
+   ],
+   "required": [
+    "policyHash",
+    "action",
+    "decision",
+    "createdAt"
+   ],
+   "attests": "an AI agent action was judged against a policy (by its hash): allowed or refused, and why; the action by the digest of its canonical JSON",
+   "added": "2026-09-29",
+   "vector": "agent-decision.json"
   }
  ]
 }
