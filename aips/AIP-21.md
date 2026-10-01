@@ -1,5 +1,10 @@
 # AIP-21: Verifiable Post-Quantum Finality per Block (Side Store, Proof RPC, Anchor as Permanent Record)
 
+> **Note added 2026-09-30.** Where this document says that only every 128th block carries a certificate, it describes
+> chain 2800 from block 17,225,968 to block 20,746,736 (2026-09-05 to 2026-09-29). Since block 20,746,736 (AIP-22
+> stage 2) a Falcon-512 certificate is carried every 32nd block and SLH-DSA seals every 128th, with at least seven of
+> ten seals per scheme since block 20,715,632 (AIP-22 stage 1).
+
 ## Preamble
 
 | Field | Value |

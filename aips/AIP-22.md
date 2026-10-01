@@ -1,5 +1,12 @@
 # AIP-22: Post-Quantum-Only Finality (Chained Quorum Certificates, PQ Validator Identity, ECDSA Demoted to Compatibility)
 
+> **Note added 2026-09-30.** Where this document describes chain 2800 "today" (a certificate of at least six of ten seals
+> per scheme every 128th block, validators named by ECDSA addresses), it describes the chain before stages 1 to 3 of this
+> AIP. On chain 2800 stage 1 (at least seven of ten seals per scheme, the full quorum) is active from block 20,715,632,
+> stage 2 (Falcon-512 every 32nd block, SLH-DSA every 128th) from block 20,746,736, both on 2026-09-29, and stage 3
+> (post-quantum validator ids in the header and in `qbft_getValidatorsByBlockNumber`) from block 20,836,228, on
+> 2026-09-30. Stages 4 and 5 (per-block post-quantum finality, the header without ECDSA) are not active on chain 2800.
+
 ## Preamble
 
 | Field | Value |
