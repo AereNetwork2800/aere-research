@@ -23,6 +23,9 @@
 #   write cap maxSeals = 5
 #   emergency ceiling minSealsCeiling: only LOWERS K (that is the theorem)
 #   blocking fork at 14,050,000: no block finalizes without the Falcon quorum
+#   Note added 2026-10-01: the "blocking fork at 14,050,000" premise was withdrawn on 2026-08-19 (that height
+#   armed a per-block rule the anchor rules had already retired, and it changed no enforcement). The FORK-*
+#   checks below model that retired rule; they say nothing about the chain after that height.
 #   registry rotation: 13,014,000 -> 7 keys ; 13,600,000 -> 9 keys ;
 #   every height is covered by EXACTLY one registry
 #

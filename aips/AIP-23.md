@@ -1,5 +1,11 @@
 # AIP-23: AERE Proof Protocol (a portable, verifiable statement + on-chain finality envelope)
 
+> **Note added 2026-10-01.** "Finality" and the level `post-quantum` in this document name what the verifier checks: that the
+> notary's record is in a state under a header whose hash the seals of a verified anchor certificate signed (section 4). Since
+> the AIP-22 erratum of 2026-10-01, such a certificate is evidence that its signers sealed that block post-quantum, in some
+> round; it does not by itself prove that the block was decided. The level names, the verdicts and the verifier's output stay
+> as they are; consumers read them.
+
 ## Preamble
 
 | Field | Value |

@@ -24,6 +24,9 @@
 #   K schedule 13,014,000:0 then 13,034,000:3 (K=3 minimum Falcon seals)
 #   write cap maxSeals = 5; emergency minSealsCeiling can only LOWER K
 #   blocking fork at 14,050,000: no block finalizes without the Falcon quorum
+#   Note added 2026-10-01: the "blocking fork at 14,050,000" premise was withdrawn on 2026-08-19 (that height
+#   armed a per-block rule the anchor rules had already retired, and it changed no enforcement). The FORK-*
+#   checks below model that retired rule; they say nothing about the chain after that height.
 #   registry rotation 13,014,000 -> 7 keys, 13,600,000 -> 9 keys
 #
 # Schedule semantics (the design being proved): a registry is active from its
