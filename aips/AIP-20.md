@@ -226,8 +226,23 @@ early is safe.
 ## Security Considerations
 
 - **Quantum threat model.** An account authorized only by ML-DSA has no key recoverable by Shor's
-  algorithm. Consensus messages are post-quantum enforced (SPEC 2.6). Node-to-node transport (RLPx)
-  remains classical; it authenticates peers, not funds, and is out of scope here.
+  algorithm. This protects the account's authorization, not the chain: consensus is outside this AIP.
+  Corrected 2026-10-01: an earlier text said here that consensus messages are post-quantum enforced.
+  On chain 2800 they are not: blocks are decided by classical ECDSA commit quorums, anchor blocks
+  carry post-quantum certificates (AIP-22 stages 1 to 3), and per-commit post-quantum enforcement
+  (AIP-22 stage 4) is not active as of that date. Node-to-node transport (RLPx) remains classical; it
+  authenticates peers, not funds, and is out of scope here.
+- **Key reuse and the empty context.** The signature covers the 32-byte `signing_hash` with the
+  empty FIPS 204 context. A key that authorizes a type-`0x50` account MUST NOT be used by a signer
+  that signs caller-supplied 32-byte values with the empty context (a generic "sign this hash"
+  interface): such a signer signs, for whoever supplies the value, a type-`0x50` transaction of that
+  supplier's choosing. A signer for any other purpose uses a different key, or a non-empty context,
+  or signs a message that is itself domain-separated (`@aere/pq-sign` signs the SHA-256 of a fixed
+  domain string, the algorithm and the message digest, which cannot equal a `signing_hash` without a
+  hash collision). Moving type `0x50` to a non-empty context would change the signing hash of every
+  transaction and is a separate, coordinated fork. Added 2026-10-01; measured on that date, the four
+  ML-DSA signing paths in the reference repository each build their own message and none signs a
+  caller-supplied value.
 - **Denial of service.** ML-DSA verification is slower than ECDSA recovery. The cost is paid in gas
   before execution, the pool verifies before storing, and pool admission is subject to the existing
   per-peer limits; the verification cost is bounded and constant per `alg_id`.
@@ -332,7 +347,10 @@ type-0x50 transaction proposed by the Nethermind-derived validator on chain 2800
 
 ## Errata
 
-None.
+- **2026-10-01, Security Considerations.** The sentence "Consensus messages are post-quantum enforced (SPEC 2.6)" was
+  false for chain 2800 and is replaced by the corrected text under "Quantum threat model". Added under "Key reuse and the
+  empty context": a key that authorizes a type-`0x50` account must not be used by a signer that signs caller-supplied
+  32-byte values with the empty context. The transaction format, the signing hash and every vector are unchanged.
 
 ## Post-Acceptance Outcome Record
 
