@@ -39,6 +39,7 @@ CONSENSUS_MODELS = [
     ("PqAnchor CEILING monotonicity (minSealsCeiling only lowers K; K_eff <= maxSeals)", "pqanchor_ceiling_monotonicity_smt.py"),
     ("PQ anchor REGISTRY index binding (loader and seal rule read ONE mapping)", "registry_index_binding_smt.py"),
     ("PQ anchor REGISTRY rotation coverage (every anchor height has exactly one registry)", "registry_rotation_coverage_smt.py"),
+    ("Anchor REWRITE BOUND under the round-free seal model (adversary: all classical keys, j PQ keys; 32 baseline, 33 with the AIP-22 erratum's sibling exception, grandparent kept; bounded iff j < K_eff, K_eff = 7 validator / 1 published follower; 128/129 in the dated 128-interval window; reference anchor pins the prefix via the unrolled hash chain; N1-N5 unbounded)", "anchor_rewrite_bound_roundfree_smt.py"),
 ]
 
 # --- CONTRACT SMT models: fund-flow + registry + PQC-verifier invariants (wired in
