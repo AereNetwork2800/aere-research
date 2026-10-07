@@ -279,6 +279,22 @@ local, so the record is read on the validator, or through Aere Cloud when that r
   block; and the agreement of the two clients on the same record. The remedy is the one the AIP-22 erratum proposes: a commit
   seal that binds the round, with a quorum of one round; it is a coordinated fork and is not scheduled.
 
+- 2026-10-07, Errata entry of 2026-10-01 (the measurement it cites): in the fixture of `AereRoundFreeCertificateTest` validators
+  0 to 8 are honest and X = 9 is a Byzantine validator that holds its own post-quantum key; the "seven valid Falcon-512 seals
+  over `M(p)` from rounds 0 and 2" are the six honest seals of validators 0, 1, 2 (round 0) and 4, 5, 6 (round 2) plus X's own,
+  and the anchor over `p` is judged in the regime of AIP-22 stage 5 (the header without the ECDSA commit quorum), which chain
+  2800 has not activated. That seven honest validators can seal an undecided sibling with more round changes is derived from
+  the QBFT rules, not run (AIP-22, Errata, 2026-10-01 and 2026-10-07). The two test classes named above, and
+  `AereRoundFreeRestartTest` beside them, are in the reference client's working tree and not in the published patch set
+  (`aere-node/patches/`, 0001 to 0008, checked 2026-10-07): they depend on the decided-head rule that reads a certificate as
+  evidence of the anchor's grandparent (AIP-22, Errata, 2026-10-01), which is in code, deployed on no network and not published;
+  they are to be published together with it. What the exception costs in rewrite depth against an adversary with every
+  classical key and no post-quantum key is derived and machine-checked in
+  `aere-research/research/rewrite-bound-round-free-seal-2026-10-07.md` and
+  `aere-research/formal-consensus/anchor_rewrite_bound_roundfree_smt.py` (33 blocks since block 20,746,736 instead of 32; 13
+  proofs, 8 negative controls). Nothing in the entry above is withdrawn by this one: the record of `aere_getPqFinality` means
+  what that entry says it means.
+
 ## Post-Acceptance Outcome Record
 
 Not accepted; nothing to record.
