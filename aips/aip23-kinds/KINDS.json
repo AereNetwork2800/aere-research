@@ -476,6 +476,69 @@
    "vector": "provenance.json"
   },
   {
+   "kind": "secret-access",
+   "statementKind": "aere-proof-of-secret-access",
+   "envelopeKind": "aere-proof-of-secret-access-attestation",
+   "fields": [
+    {
+     "name": "presentationHash",
+     "type": "digest",
+     "note": "sha256 of the content, 0x + 64 hex"
+    },
+    {
+     "name": "policyHash",
+     "type": "digest",
+     "note": "sha256 of the content, 0x + 64 hex"
+    },
+    {
+     "name": "service",
+     "type": "plain"
+    },
+    {
+     "name": "secret",
+     "type": "plain"
+    },
+    {
+     "name": "version",
+     "type": "plain"
+    },
+    {
+     "name": "operation",
+     "type": "plain"
+    },
+    {
+     "name": "verdict",
+     "type": "plain"
+    },
+    {
+     "name": "rules",
+     "type": "plain"
+    },
+    {
+     "name": "grant",
+     "type": "plain"
+    },
+    {
+     "name": "holder",
+     "type": "plain"
+    },
+    {
+     "name": "presenter",
+     "type": "plain"
+    }
+   ],
+   "required": [
+    "service",
+    "operation",
+    "verdict",
+    "presentationHash",
+    "createdAt"
+   ],
+   "attests": "a secrets service judged one request (put, get, rotate, revoke or grant) on a named secret and version: the verdict and the rules that decided it, the presented identity (presentation digest), the holder and presenter, the grant and the policy (digest); never the value",
+   "added": "2026-10-18",
+   "vector": "secret-access.json"
+  },
+  {
    "kind": "ai",
    "statementKind": "aere-proof-of-ai",
    "envelopeKind": "aere-proof-of-ai-attestation",
