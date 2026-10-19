@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "aere-proof-of-agent-witness-checkpoint-attestation",
+ "statement": {
+  "v": 1,
+  "kind": "aere-proof-of-agent-witness-checkpoint",
+  "root": "0x5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+  "previous": "0x6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b",
+  "log": "aere-agent-witness/28001",
+  "witness": "aere-witness:7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+  "chainId": 28001,
+  "treeSize": 3,
+  "maxMergeDelay": 1800,
+  "createdAt": "2026-09-26T00:00:00Z"
+ },
+ "statementHash": "0x52c07602afdc773b6b2441b5899161a192b973ad4c9fcad52f6f4c1ef3ca2aca"
+}

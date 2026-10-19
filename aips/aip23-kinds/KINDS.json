@@ -573,6 +573,67 @@
    "vector": "secret-access.json"
   },
   {
+   "kind": "agent-witness-checkpoint",
+   "statementKind": "aere-proof-of-agent-witness-checkpoint",
+   "envelopeKind": "aere-proof-of-agent-witness-checkpoint-attestation",
+   "fields": [
+    {
+     "name": "root",
+     "type": "hash",
+     "note": "already a 32-byte hash (0x + 64 hex); any other form is refused, not hashed",
+     "values": "a 32-byte hash, 0x + 64 lowercase hex (the RFC 9162 root of the log)"
+    },
+    {
+     "name": "previous",
+     "type": "hash",
+     "note": "already a 32-byte hash (0x + 64 hex); any other form is refused, not hashed",
+     "values": "the statementHash of the checkpoint before, 0x + 64 lowercase hex (absent on the first)"
+    },
+    {
+     "name": "log",
+     "type": "plain",
+     "values": "1 to 256 printable ASCII characters without spaces (the log name)"
+    },
+    {
+     "name": "witness",
+     "type": "plain",
+     "values": "aere-witness: + 40 lowercase hex (derived from the ML-DSA-65 key of the witness)"
+    },
+    {
+     "name": "chainId",
+     "type": "plain",
+     "values": "a positive integer (the chain the checkpoints are notarized on)"
+    },
+    {
+     "name": "treeSize",
+     "type": "plain",
+     "values": "an integer >= 1 (the number of heads in the log)"
+    },
+    {
+     "name": "maxMergeDelay",
+     "type": "plain",
+     "values": "an integer number of seconds >= 1 (the maximum merge delay)"
+    },
+    {
+     "name": "createdAt",
+     "type": "plain",
+     "values": "an RFC 3339 time"
+    }
+   ],
+   "required": [
+    "root",
+    "log",
+    "witness",
+    "chainId",
+    "treeSize",
+    "maxMergeDelay",
+    "createdAt"
+   ],
+   "attests": "a checkpoint of the hosted agents witness log (in the form of a transparency log checkpoint: log name, size, RFC 9162 root): the size and root of the tree of the agent ledger heads it received, the previous checkpoint (statementHash), the witness id (derived from its ML-DSA-65 key, which signs the envelope), the chain on which checkpoints are notarized and the maximum merge delay in seconds; the leaves are digests of signed heads, nothing of any ledger",
+   "added": "2026-10-19",
+   "vector": "agent-witness-checkpoint.json"
+  },
+  {
    "kind": "ai",
    "statementKind": "aere-proof-of-ai",
    "envelopeKind": "aere-proof-of-ai-attestation",
