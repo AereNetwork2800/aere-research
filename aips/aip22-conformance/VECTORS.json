@@ -4387,7 +4387,7 @@
    "id": "28001-equivocation-prepare",
    "valid": true,
    "chainId": 28001,
-   "description": "The PREPARE equivocation object recorded on chain 28001 by the stage-6 drill instance of the repaired form (D-476; transaction 0xa0a14e8e998047a077efaf746165b48dc4d68a049ad60afef7445d57e4bdbbe8, block 6363715); pre-images name drill chain 28099 and a drill key epoch, never a validator of 28001 or 2800.",
+   "description": "The PREPARE equivocation object recorded on chain 28001 by the stage-6 drill instance of the repaired form of 2026-10-16 (transaction 0xa0a14e8e998047a077efaf746165b48dc4d68a049ad60afef7445d57e4bdbbe8, block 6363715); pre-images name drill chain 28099 and a drill key epoch, never a validator of 28001 or 2800.",
    "blocks": [],
    "evidence": {
     "instance": "0x9368068bB6915238D80e730f42b120a4887B7441",
@@ -4412,7 +4412,7 @@
    "id": "28001-equivocation-commit",
    "valid": true,
    "chainId": 28001,
-   "description": "The COMMIT-2 (round-bound) equivocation object recorded on chain 28001 by the stage-6 drill instance of the repaired form (D-476; transaction 0x02edcf891304eef07ce27d3ccb440cdc823315b579244c00c707b0836284bfda, block 6363724); pre-images name drill chain 28099 and a drill key epoch, never a validator of 28001 or 2800.",
+   "description": "The COMMIT-2 (round-bound) equivocation object recorded on chain 28001 by the stage-6 drill instance of the repaired form of 2026-10-16 (transaction 0x02edcf891304eef07ce27d3ccb440cdc823315b579244c00c707b0836284bfda, block 6363724); pre-images name drill chain 28099 and a drill key epoch, never a validator of 28001 or 2800.",
    "blocks": [],
    "evidence": {
     "instance": "0x9368068bB6915238D80e730f42b120a4887B7441",
