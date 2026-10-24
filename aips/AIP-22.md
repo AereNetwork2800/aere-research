@@ -1,5 +1,13 @@
 # AIP-22: Post-Quantum-Only Finality (Chained Quorum Certificates, PQ Validator Identity, ECDSA Demoted to Compatibility)
 
+> **Note added 2026-10-24.** Stage R of this AIP (the post-quantum commit seal bound to the consensus round, COMMIT-2, and the v3 anchor
+> certificate that carries the round; `aere.pq.commitRoundBlock`) is in force on chain 2800 since block 24,148,752 (2026-10-24; carried
+> by every validator since 2026-10-21). From that block, an anchor certificate v3 carrying the quorum of a single round proves that the
+> anchor's parent was decided (the withdrawal in the correction of 2026-10-01 is lifted from that block on; below it the correction
+> stands). Stage 4 (per-block post-quantum finality) takes effect at block 24,300,000, a height announced on 2026-10-22. Where this
+> document describes chain 2800 "today", it describes the chain at the date of the note the sentence sits in; the live values are
+> measured on https://aere.network/capabilities.
+>
 > **Note added 2026-09-30.** Where this document describes chain 2800 "today" (a certificate of at least six of ten seals
 > per scheme every 128th block, validators named by ECDSA addresses), it describes the chain before stages 1 to 3 of this
 > AIP. On chain 2800 stage 1 (at least seven of ten seals per scheme, as many as the quorum) is active from block 20,715,632,

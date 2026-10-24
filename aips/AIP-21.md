@@ -1,5 +1,11 @@
 # AIP-21: Verifiable Post-Quantum Finality per Block (Side Store, Proof RPC, Anchor as Permanent Record)
 
+> **Note added 2026-10-24.** Since block 24,148,752 (2026-10-24; AIP-22 stage R) the post-quantum commit seal this record counts carries
+> the consensus round (COMMIT-2), the record names that round (`decidedRound`, `sealForm` = `anchor-round`), and the anchor certificate
+> is v3: a v3 certificate carrying the quorum of a single round proves that the anchor's parent was decided. The correction of
+> 2026-10-01 below stands for blocks below 24,148,752. The certificate grid on chain 2800 is unchanged (Falcon-512 every 32nd block,
+> SLH-DSA every 128th, at least seven of ten seals per scheme).
+>
 > **Note added 2026-09-30.** Where this document says that only every 128th block carries a certificate, it describes
 > chain 2800 from block 17,225,968 to block 20,746,736 (2026-09-05 to 2026-09-29). Since block 20,746,736 (AIP-22
 > stage 2) a Falcon-512 certificate is carried every 32nd block and SLH-DSA seals every 128th, with at least seven of
