@@ -67,7 +67,7 @@ describe the decisions behind the live system.
 package for the exact rules and heights):** the anchor certificate under the block
 hash (every 32nd block from 13,014,000, every 128th from 17,225,968 to 20,746,736, every
 32nd again since, with SLH-DSA every 128th; hybrid Falcon-512 + SLH-DSA since 17,047,600;
-at least seven valid seals per scheme of the ten validators, as many as the quorum, since 20,715,632 (the seals prove those validators signed the block, not that it was decided, per the AIP-22 erratum of 2026-10-01), six from 14,961,456), post-quantum validator ids in consensus since 20,836,228
+at least seven valid seals per scheme of the ten validators, as many as the quorum, since 20,715,632 (below block 24,148,752 the seals proved those validators signed the block, not that it was decided, per the AIP-22 erratum of 2026-10-01, and from that block a certificate that carries the quorum of one round proves the decision), six from 14,961,456), post-quantum validator ids in consensus since 20,836,228
 (AIP-22 stages 1 to 3, 2026-09-29 and 2026-09-30), and the per-message Falcon-512 enforcement: every validator
 refuses a commit without a seal, and the nine validators that run the primary, Besu-derived client refuse every
 QBFT message without one (heights 17,250,000 to 17,700,000, September 2026); the second, Nethermind-derived
