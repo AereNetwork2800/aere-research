@@ -32,8 +32,8 @@ Two further limits worth knowing before you judge anything else here:
 - The on-chain zero-knowledge verifiers are classical BN254. They are broken by Shor's algorithm
   like any other elliptic-curve construction, and we do not describe them as quantum-safe.
 
-The network is operated by nine Foundation-run validators (f=2, commit quorum 6 of 9; seven until
-2026-08-09), so its Nakamoto coefficient is effectively one today. That is a real limitation, it is on the roadmap, and it is not fixed by any
+The network is operated by ten Foundation-run validators since 2026-09-11 (f=3, commit quorum 7 of 10; nine from
+2026-08-09, seven before; this sentence corrected on 2026-10-26), so its Nakamoto coefficient is effectively one today. That is a real limitation, it is on the roadmap, and it is not fixed by any
 code in this repository.
 
 Two more limits, both of which cut against claims made in this repository:
