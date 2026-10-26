@@ -91,7 +91,7 @@ from an SP1 6.1.0 proof chain. Next free precompile address after Falcon-HashToP
   the real path), so the top level still returns EMPTY for every real SP1 proof. See sections (a), (b),
   (c), (d), (e), (f), and 8 below and `../../docs/AERE-STARK-VERIFIER-PORT-SPEC.md`.
 - Mainnet chain 2800 has exactly the FIVE PQC precompiles 0x0AE1..0x0AE5. 0x0AE8 is not on any Aere
-  network. Consensus stays classical secp256k1 ECDSA QBFT - this is an EVM-layer precompile only.
+  network. Consensus is a separate layer - this is an EVM-layer precompile only.
 
 ## Layout
 

@@ -78,9 +78,15 @@ The rules that get proposals bounced fastest:
   fixture), **spec** (a configured or standardized value), or **estimate**.
 - **Write "to be measured"** rather than guessing. A guessed gas figure is worse
   than an absent one, because the reader cannot tell it is a guess.
-- **Do not claim post-quantum consensus.** Aere consensus is classical secp256k1
-  ECDSA QBFT. Aere's post-quantum work is at the signature, account and
-  application layers. A proposal that blurs this will be sent back.
+- **Do not claim post-quantum consensus without its limits.** On chain 2800
+  anchor blocks carry a post-quantum certificate under their hash since block
+  13,014,000, and since block 24,300,000 (AIP-22 stage 4) a consensus vote
+  counts only with the verified post-quantum seal of its author (headers still
+  carry ECDSA commit seals until AIP-22 stage 5); the transport between nodes is
+  still secp256k1. Aere's post-quantum work is also at the signature, account
+  and application layers. A proposal that blurs this will be sent back (this
+  rule corrected on 2026-10-26: until that date it said that Aere consensus is
+  classical secp256k1 ECDSA QBFT).
 
 ### Step 2: submit it
 
