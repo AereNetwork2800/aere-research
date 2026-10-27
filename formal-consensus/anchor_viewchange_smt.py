@@ -248,7 +248,7 @@ if allok:
     print("  [VERIFY] keccak256 injectivity (a different block gives a different digest) is")
     print("  modelled, not re-proved. BOUNDARY: design-level composition of the QBFT lock and")
     print("  the certificate binding, not Besu/EVM bytecode; classical ECDSA consensus with an")
-    print("  ADDITIVE post-quantum anchor.")
+    print("  ADDITIVE post-quantum anchor, as on chain 2800 when this model was written (August 2026).")
 else:
     print("  NOT fully established (see FAILED / unexpected result above).")
 import sys

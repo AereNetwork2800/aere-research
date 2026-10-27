@@ -195,7 +195,8 @@ if allok:
     print("  and the on-chain path is fail-closed off until configured; its codeless-verifier (L1)")
     print("  guard and fail-closed binding are covered by the aere-pq-screen Hardhat tests, not")
     print("  modelled here. Application-layer compliance tooling, no funds, no PII on chain (an")
-    print("  anonymous bitset keyed by numeric index), consensus classical ECDSA QBFT. DESIGN-level")
+    print("  anonymous bitset keyed by numeric index), no change to consensus (classical ECDSA QBFT")
+    print("  when this model was written, before 2026-08-02; see the aere-node SPEC.md for today). DESIGN-level")
     print("  state logic, not the compiled EVM bytecode.")
 else:
     print("  NOT fully established (see FAILED / unexpected CEX above).")

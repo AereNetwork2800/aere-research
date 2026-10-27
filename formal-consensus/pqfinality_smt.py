@@ -254,7 +254,8 @@ if allok:
     print("  distinct hash-based attestations over the domain-bound block exist under the root) is")
     print("  [MEASURE], NOT implemented, proven only against a MOCK gateway in the contract tests.")
     print("  keccak256 injectivity (root / domain collision-resistance) is [VERIFY], modelled here.")
-    print("  DESIGN: additive PQ finality, Aere consensus stays classical ECDSA QBFT; this checks")
+    print("  DESIGN: additive PQ finality, beside consensus (classical ECDSA QBFT when this model")
+    print("  was written, before 2026-08-02; see the aere-node SPEC.md for the chain of today); this checks")
     print("  the guard logic, not the compiled EVM bytecode.")
 else:
     print("  NOT fully established (see FAILED / unexpected CEX above).")

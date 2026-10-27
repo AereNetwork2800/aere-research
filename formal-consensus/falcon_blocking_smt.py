@@ -25,9 +25,10 @@
 #
 # HONEST BOUNDARY: B-SAFETY per-N is a BOUNDED check; the intersection lemma and
 # the N-f>=quorum liveness identity are UNBOUNDED (all N). This is the certificate
-# COMBINATORICS of the design, not the Besu Java code, and NOT mainnet: chain
-# 2800 runs classical ECDSA QBFT and the Falcon layer there is LOG-ONLY, not
-# blocking (blocking requires N>=7 + a re-genesis with a Falcon anchor).
+# COMBINATORICS of the design, not the Besu Java code, and NOT mainnet: when this
+# model was written (before 2026-08-02) chain 2800 ran classical ECDSA QBFT and its
+# Falcon layer was LOG-ONLY, not blocking (dated on 2026-10-27; see the aere-node
+# SPEC.md for the chain of today).
 # -----------------------------------------------------------------------------
 from z3 import (Int, Bool, Solver, And, Or, Not, Implies, If, Sum, sat, unsat)
 
@@ -191,7 +192,7 @@ check("THRESHOLD-T1b N=7 IS safe(f=2) AND live(N-2=5>=q=5) for 2 faults "
 # (T2) SINGLE-Falcon-fault liveness margin: margin1(N) = (N-1) - quorum(N).
 #      margin1 == 0 EXACTLY at N in {4,5} (a single fault forces ALL remaining
 #      honest to sign; any further crash/slowness halts) and margin1 >= 1 at
-#      N >= 6. The current AERE mainnet size N=5 has ZERO single-fault margin;
+#      N >= 6. The AERE mainnet size of that time, N=5, had ZERO single-fault margin;
 #      N=7 (the next BFT-OPTIMAL 3f+1 size) both restores positive margin AND
 #      tolerates 2 Falcon faults (T1) -- that combination is the driver for N>=7.
 print("    single-fault margin (N-1)-quorum(N):  "
@@ -425,8 +426,10 @@ if allok:
     print("  an empty eligible set (F5, with the fail-open trap firing as a control); and arms")
     print("  at full margin under coverage k=N (FIX-ARM).")
     print("  BOUNDARY: bounded per-N/per-k safety; unbounded liveness identity; DESIGN")
-    print("  combinatorics not Besu bytecode; mainnet Falcon layer is LOG-ONLY, not")
-    print("  blocking (blocking needs N>=7 + an ADDRESS-BOUND registry covering the set).")
+    print("  combinatorics not Besu bytecode; the mainnet Falcon layer was log-only, not blocking,")
+    print("  until 2026-08-14 (blocking needs N>=7 + an ADDRESS-BOUND registry covering the set);")
+    print("  since then a validator refuses an anchor block whose certificate holds fewer valid seals than")
+    print("  the schedule requires (aere-node SPEC.md).")
 else:
     print("  NOT fully established (see FAILED / unexpected result above).")
 import sys

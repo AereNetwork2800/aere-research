@@ -179,7 +179,8 @@ if allok:
     print("  un-activated chain) is a trusted primitive, modelled here as the verify predicate, not")
     print("  re-proved. keccak256 injectivity (the nonce-bound record hash) is [VERIFY], modelled.")
     print("  DESIGN: this contract records ATTESTATIONS about recovery events; it does not observe")
-    print("  consensus, halt the chain, or activate PQ consensus (still classical ECDSA QBFT). The")
+    print("  consensus, halt the chain, or activate PQ consensus (consensus was classical ECDSA QBFT")
+    print("  when this model was written, before 2026-08-02; see the aere-node SPEC.md for today). The")
     print("  uint64 nonce cannot realistically overflow. This checks the guard logic, not the")
     print("  compiled EVM bytecode.")
 else:

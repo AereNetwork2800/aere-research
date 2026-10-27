@@ -168,7 +168,8 @@ if allok:
     print("  curates WHO may write but cannot set a reputation value or exceed the clamp. The live")
     print("  AereAIReputation computes the score FROM the delta; this model bounds what the adapter")
     print("  forwards (authorized + clamped), not the live contract's score formula. Application-")
-    print("  layer, no funds, consensus classical ECDSA. DESIGN-level guard logic, not the bytecode.")
+    print("  layer, no funds, no change to consensus (classical ECDSA when this model was written,")
+    print("  before 2026-08-02; see the aere-node SPEC.md for today). DESIGN-level guard logic, not the bytecode.")
 else:
     print("  NOT fully established (see FAILED / unexpected CEX above).")
 import sys

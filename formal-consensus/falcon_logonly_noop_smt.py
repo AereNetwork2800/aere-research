@@ -160,8 +160,10 @@ if allok:
     print("  strict no-op with zero halt risk. Both negative controls FIRE: putting the")
     print("  cert in the pre-image makes the hash cert-dependent, and letting the cert")
     print("  gate in log-only mode changes the committable set -- so the EXCLUSION and")
-    print("  the always-true gate are each load-bearing. This is exactly the mainnet")
-    print("  (chain 2800) posture: log-only, additive, non-gating.")
+    print("  the always-true gate are each load-bearing. This was exactly the mainnet")
+    print("  (chain 2800) posture when this model was written, before 2026-08-02: log-only, additive,")
+    print("  non-gating; since 2026-08-14 a validator refuses an anchor block whose certificate holds fewer")
+    print("  valid seals than the schedule requires.")
 else:
     print("  NOT fully established (see FAILED / unexpected result above).")
 import sys

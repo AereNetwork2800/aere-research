@@ -52,11 +52,12 @@
 # uninterpreted function with an injectivity constraint over the terms used.
 #
 # HONEST BOUNDARY: this is the certificate/registry DESIGN combinatorics of the
-# activation transition, NOT the Besu Java bytecode, and NOT mainnet. Chain 2800
-# runs classical ECDSA QBFT (N=7, f=2, quorum 5); the Falcon layer there is
-# LOG-ONLY, non-gating, and carries no certificate. Activating BLOCKING and the
-# contract-anchored registry is isolated-testnet R&D and remains audit-gated and
-# founder-gated. A2's per-N conflict check is bounded (N=7); the fork-gate and
+# activation transition, NOT the Besu Java bytecode, and NOT mainnet. When this
+# model was written (before 2026-08-02) chain 2800 ran classical ECDSA QBFT (N=7, f=2,
+# quorum 5) and its Falcon layer was LOG-ONLY, non-gating, with no certificate, and
+# activating BLOCKING and the contract-anchored registry was isolated-testnet R&D,
+# audit-gated and founder-gated (dated on 2026-10-27; the chain of today is in the
+# aere-node SPEC.md). A2's per-N conflict check is bounded (N=7); the fork-gate and
 # registry lemmas are unbounded over the modeled variables. Cryptographic
 # soundness of Falcon-512 / keccak256 is out of scope (NIST KAT + precompile).
 # -----------------------------------------------------------------------------
@@ -88,7 +89,7 @@ def check(name, s, expect_unsat=True, kind="PROOF"):
 N = 7
 q = quorum(N); f = faultbound(N)
 print("### AERE PQC ACTIVATION transition -- log-only->blocking + contract-anchored Falcon registry\n")
-print(f"    live/target set N={N}: quorum q={q}, fault bound f={f}  (chain 2800 = classical ECDSA QBFT)\n")
+print(f"    modelled set N={N}: quorum q={q}, fault bound f={f}  (the chain 2800 set, then classical ECDSA QBFT, when this model was written, before 2026-08-02)\n")
 
 # =============================================================================
 # GROUP A -- NO SPLIT ACROSS THE ACTIVATION HEIGHT.
@@ -328,9 +329,10 @@ if allok:
     print("  so each guard (single fork constant, ceil(2N/3), fork-gating, immutability, fail-")
     print("  closed) is load-bearing.")
     print("  BOUNDARY: DESIGN combinatorics of the transition, NOT Besu bytecode, NOT mainnet.")
-    print("  Chain 2800 = classical ECDSA QBFT (N=7,f=2,q=5); the Falcon layer there is LOG-ONLY")
-    print("  and non-gating. Blocking + contract-anchored registry stay isolated-testnet R&D,")
-    print("  audit-gated and founder-gated.")
+    print("  When this model was written, before 2026-08-02, chain 2800 was classical ECDSA QBFT")
+    print("  (N=7, f=2, q=5) with a log-only, non-gating Falcon layer, and blocking with a")
+    print("  contract-anchored registry was isolated-testnet R&D; the chain of today is described")
+    print("  in the aere-node SPEC.md (this paragraph dated on 2026-10-27).")
 else:
     print("  NOT fully established (see FAILED / unexpected result above).")
 import sys

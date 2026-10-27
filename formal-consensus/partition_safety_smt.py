@@ -243,7 +243,8 @@ if allok:
     print("  This is the parametric N=9 companion to formal-tla/QBFTPartition.tla, which")
     print("  TLC checks exhaustively at N=4; cross-method + cross-scale agreement is the")
     print("  point. BOUNDARY: design combinatorics of partition-era quorum formation, not")
-    print("  Besu bytecode; single-height agreement; classical ECDSA (not post-quantum).")
+    print("  Besu bytecode; single-height agreement; the model treats the votes as classical ECDSA")
+    print("  signatures, as on chain 2800 when it was written (August 2026), not post-quantum ones.")
 else:
     print("  NOT fully established (see FAILED / unexpected result above).")
 import sys

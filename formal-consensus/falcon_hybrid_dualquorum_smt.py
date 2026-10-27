@@ -40,7 +40,8 @@
 #
 # HONEST BOUNDARY: bounded per-N checks over N in {7,9,11(,13)}; DESIGN
 # combinatorics of the dual-quorum rule, NOT the Besu Java bytecode; NOT mainnet
-# (chain 2800 is classical ECDSA QBFT, N=7, no Falcon layer of any kind).
+# (chain 2800 was classical ECDSA QBFT, N=7, with no Falcon layer of any kind when
+# this model was written, before 2026-08-02; dated on 2026-10-27).
 # Cryptographic soundness of Falcon-512 is out of scope (NIST KAT / precompile).
 # -----------------------------------------------------------------------------
 from z3 import Int, Bool, Solver, And, Or, Not, Implies, If, Sum, sat, unsat
@@ -356,7 +357,8 @@ if allok:
     print("  ECDSA leg even when M<N (HM-FIX-SAFETY), is never weaker than ECDSA (HM-FIX-NEVER-")
     print("  WEAKER), and restores full margin under coverage k=N (HM-FIX-ARM).")
     print("  All negative controls FIRE. BOUNDARY: bounded per-N/per-k design combinatorics, not")
-    print("  Besu bytecode, not mainnet (chain 2800 = classical ECDSA QBFT, no Falcon layer).")
+    print("  Besu bytecode, not mainnet (chain 2800 was classical ECDSA QBFT with no Falcon layer")
+    print("  when this model was written, before 2026-08-02; see the aere-node SPEC.md for today).")
 else:
     print("  NOT fully established (see FAILED / unexpected result above).")
 import sys
