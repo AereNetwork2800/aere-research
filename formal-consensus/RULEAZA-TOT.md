@@ -75,11 +75,14 @@ on the delivery of messages between groups) and checks it exhaustively at N=4. S
 ### The run (much faster under Linux, or WSL on Windows, than natively on Windows)
 
 Write a script, copy it, run it without inline quotes. Every run uses `-deadlock`, because the protocol TERMINATES
-normally (everyone has decided) and termination is not a defect:
+normally (everyone has decided) and termination is not a defect. The models are in the development tree only: the TLA+
+results below cannot be rerun from the public repositories today (corrected 2026-10-27: the script asked for the root of
+your clone, where `formal-tla/` does not exist):
 
 ```bash
 # copy the directory outside any mounted Windows drive (a faster run)
-AERE_REPO=/path/to/the/clone        # the root of your clone; the formal-tla/ directory sits directly under it
+AERE_REPO=/path/to/the/development/tree   # formal-tla/ is not in the public aere-research repository, so this run
+                                          # cannot be reproduced from a public clone today
 mkdir -p /root/ftla
 cp -f "$AERE_REPO"/formal-tla/*.tla /root/ftla/
 cp -f "$AERE_REPO"/formal-tla/*.cfg /root/ftla/

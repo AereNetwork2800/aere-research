@@ -1,7 +1,9 @@
 # MachineInterface (MI) contract, Execution Kernel treapta 1
 
-Chain 2800 (AERE). Written 2026-08-15, the day the post-quantum consensus milestone went
-live at block 14,050,000. This is the seam for interface **I3** in
+Chain 2800 (AERE). Written 2026-08-15 (Corrected 2026-10-27: this line said it was written the day
+the post-quantum consensus milestone went live at block 14,050,000; that claim was withdrawn on
+2026-08-19, nothing changed at that height, see https://aere.network/docs/network/forks.html).
+This is the seam for interface **I3** in
 `aerenew/strategie/EXECUTION-KERNEL-2026-08-15.md`.
 
 This document is a **contract**, not an implementation. Treapta 1 adds no new infrastructure.
@@ -145,7 +147,8 @@ both directions (section 7). Two MI results for the same input are equal when, a
 Determinism is a claim about these commitments, not about internal representation. Two clients
 may lay out their trie nodes differently in memory, name their threads differently, and store
 `extraData` differently for the same block (QBFT lets each node assemble the final header
-locally, and the block hash does not cover the seals; see `CLAUDE.md`). None of that is an MI
+locally, and the block hash does not cover the seals; see aere-node `SPEC.md`, section 2.3; corrected
+2026-10-27: this pointed to a file that is not public). None of that is an MI
 input or output. Only the commitments above are.
 
 **Determinism is measured across implementations, not asserted from one.** A single client
