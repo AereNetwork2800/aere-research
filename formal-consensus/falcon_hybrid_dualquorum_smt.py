@@ -346,7 +346,7 @@ if allok:
     print("  {7,9,11} under <= f equivocating faults of each kind (H1); a block missing EITHER")
     print("  quorum is REJECTED (H2a/H2b); and every hybrid-valid block is ECDSA-valid, so the")
     print("  Falcon requirement can only SHRINK the committable set -> the hybrid chain is AT")
-    print("  LEAST AS SAFE as today's ECDSA-only chain, a Falcon bug can never make it worse")
+    print("  LEAST AS SAFE as the ECDSA-only chain of 2026-07-18, when this model was written; a Falcon bug can never make it worse")
     print("  (H3, the core migration guarantee). The cost is liveness: hybrid needs 2f+1")
     print("  validators good in BOTH dimensions; at f+1 combined-bad it can stall where")
     print("  ECDSA-only would not (H4). N=7 has ZERO two-fault margin; N=9/N=11 restore margin.")

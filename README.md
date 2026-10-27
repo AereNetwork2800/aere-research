@@ -55,8 +55,8 @@ Two more limits, both of which cut against claims made in this repository:
 
 ## Layout
 
-- `formal-consensus/` Z3 / SMT models of consensus and contract safety properties (30 Python
-  models plus a Quint spec `FalconQuorum.qnt`), driven by `run_consensus_verification.py`. These
+- `formal-consensus/` Z3 / SMT models of consensus and contract safety properties (37 Python
+  models, counted on 2026-10-27, plus a Quint spec `FalconQuorum.qnt`), driven by `run_consensus_verification.py`. These
   cover QBFT safety and liveness, the money-contract invariants, and a PROPOSED hybrid
   dual-quorum activation that is modelled research and is NOT running on chain 2800, and the
   invariants. `CONSENSUS-VERIFICATION-2026-07-12.md` documents the results.
@@ -84,8 +84,9 @@ python run_consensus_verification.py
 ```
 
 The STARK references are cross-checked against their ground-truth vectors; see each
-`spec-*.md` and the `test_*.py` files. Full commands and expected outputs are in the `aere-docs`
-repository (`REPRODUCE.md`).
+`spec-*.md` and the `test_*.py` files. Full commands and expected outputs, dated, are in the `aere-docs`
+repository (`REPRODUCE.md`; its section 3b gives the result of the command above as measured on 2026-10-27, and
+the older runs it records use the paths of the development tree).
 
 ## What is deliberately not here
 

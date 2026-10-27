@@ -66,7 +66,7 @@ ANCHOR_STEP    = 32
 K_STEP_HEIGHT  = 13_034_000   # K schedule: 13014000:0, 13034000:3
 K_MIN_SEALS    = 3
 MAX_SEALS      = 5            # write cap
-FORK_BLOCKING  = 14_050_000   # no finality without the Falcon quorum from here
+FORK_BLOCKING  = 14_050_000   # the withdrawn 'blocking fork' height (2026-08-19: it changed no enforcement), kept as a modelled bound
 REG1_HEIGHT    = 13_014_000
 REG1_KEYS      = 7
 REG2_HEIGHT    = 13_600_000
@@ -123,7 +123,9 @@ def check(name, s, expect_unsat=True, kind="PROOF"):
     return ok
 
 print("### AERE PQ anchor -- REGISTRY ROTATION COVERAGE"
-      " (R1@13,014,000 x7 keys, R2@13,600,000 x9 keys)\n")
+      " (R1@13,014,000 x7 keys, R2@13,600,000 x9 keys: the registries of 2026-08-15)")
+print("### (dated 2026-10-27: later epochs, ten keys from 2026-09-11 and post-quantum ids from block 20,836,228, are not")
+print("### modelled here; 14,050,000 below is the withdrawn 'blocking fork' height, which changed no enforcement)\n")
 
 # =============================================================================
 # C1a  NO GAP: every anchor height >= 13,014,000 has at least one registry
@@ -178,7 +180,7 @@ check("boundary: K-step height 13,034,000 IS anchor-aligned "
 s = Solver()
 k, r = Int('k'), Int('r')
 s.add(FORK_BLOCKING == ANCHOR0 + ANCHOR_STEP * k + r, r >= 1, r <= 31)
-check("boundary: blocking fork 14,050,000 IS anchor-aligned "
+check("boundary: the withdrawn fork height 14,050,000 IS anchor-aligned "
       "(remainder 1..31 is infeasible)", s)
 
 # =============================================================================
@@ -223,7 +225,7 @@ h = Int('h')
 add_anchor(s, h, 'k')
 s.add(h >= FORK_BLOCKING)
 s.add(Or(Not(active_r2(h)), active_r1(h)))     # negate: not-R2 or still-R1
-check("blocking era: every anchor >= 14,050,000 is covered by the 9-key R2 "
+check("modelled range: every anchor >= 14,050,000 is covered by the 9-key R2 "
       "and only by it", s)
 
 # the active registry at any blocking-era anchor can supply the Falcon quorum
@@ -232,8 +234,8 @@ h = Int('h')
 add_anchor(s, h, 'k')
 s.add(h >= FORK_BLOCKING)
 s.add(reg_size(lookup(h)) < QBFT_QUORUM)       # negate: registry too small
-check("blocking era: active registry size (9) >= Falcon quorum (6) at every "
-      "blocking-era anchor", s)
+check("modelled range: active registry size (9) >= Falcon quorum (6) at every "
+      "anchor >= 14,050,000", s)
 
 # minSealsCeiling only LOWERS K; effective K never exceeds K=3, the write cap
 # maxSeals=5, or the size of the registry active at any covered anchor
@@ -308,9 +310,9 @@ if allok:
     print("  active-until-next semantics) covers every anchor height >= 13,014,000")
     print("  with EXACTLY one registry, unbounded in height: no gap, no overlap.")
     print("  The rotation boundary 13,600,000 is not anchor-aligned and interval")
-    print("  coverage loses no anchor; the K-step and blocking-fork heights are")
+    print("  coverage loses no anchor; the K-step height and the withdrawn fork height are")
     print("  anchor-aligned. Anchor-keyed validation is replay-stable and rejects")
-    print("  R2-only keys on R1-era anchors; the blocking era >= 14,050,000 is")
+    print("  R2-only keys on R1-era anchors; with the registries of 2026-08-15, every anchor >= 14,050,000 is")
     print("  served entirely by the 9-key registry, which always covers the Falcon")
     print("  quorum (6) and the effective K (<= 3 <= maxSeals 5). All four negative")
     print("  controls FIRE: a gapped schedule orphans an anchor, a forgotten")
