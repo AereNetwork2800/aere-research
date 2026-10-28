@@ -13,7 +13,11 @@ Paths that DO resolve are written relative to a side-by-side checkout of the Aer
 repositories, so they begin with a repository name, for example
 `aere-contracts/contracts/pqc/AereCryptoRegistry.sol`.
 
-Unresolvable distinct paths in this repository: **138**.
+Unresolvable distinct paths in this repository: **139**.
+
+*Updated 2026-10-28:* the two TLA+ models are cited as `formal-tla/...` (the development tree, not this repository; see
+formal-consensus/RULEAZA-TOT.md), and the head registry manifest that the AIP-22 note of 2026-10-27 was read from is served at
+https://aere.network/pq/manifests/registry-v3-20836228.json, not stored here.
 
 - `83-binar-nod-f2.sh`  cited in: aere-research/aips/AIP-21.md
 - `89-finalitate-usa-client2.sh`  cited in: aere-research/aips/AIP-21.md
@@ -29,8 +33,6 @@ Unresolvable distinct paths in this repository: **138**.
 - `aerenew/docs/PQ-STARK-VERIFIER-ACTIVATION-2026-07-18.md`  cited in: aere-research/aips/AIP-16.md
 - `aerenew/docs/PQ-STARK-VERIFIER-PRECOMPILE-2026-07-18.md`  cited in: aere-research/aips/AIP-16.md
 - `aerenew/docs/TRANZITIA-QBFT-SETTLED-2026-07-20.md`  cited in: aere-research/aips/AIP-3.md
-- `aerenew/formal-tla/QBFT.tla`  cited in: aere-research/formal-consensus/RULEAZA-TOT.md
-- `aerenew/formal-tla/QBFTPartition.tla`  cited in: aere-research/formal-consensus/RULEAZA-TOT.md
 - `aerenew/scripts/deschise/flaguri-verify.cjs`  cited in: aere-research/VERIFY-POLICY.md
 - `aerenew/strategie/EXECUTION-KERNEL-2026-08-15.md`  cited in: aere-research/execution-kernel/MACHINE-INTERFACE-CONTRACT.md
 - `AIP-N.md`  cited in: aere-research/aips/AIP-1.md, aere-research/aips/CONTRIBUTING.md, aere-research/aips/README.md
@@ -95,6 +97,8 @@ Unresolvable distinct paths in this repository: **138**.
 - `falconbench-bouncycastle.txt`  cited in: aere-research/aips/AIP-22.md
 - `finalitate-proxy.mjs`  cited in: aere-research/aips/AIP-21.md
 - `folder.rs`  cited in: aere-research/pq-stark/README.md
+- `formal-tla/QBFT.tla`  cited in: aere-research/formal-consensus/RULEAZA-TOT.md
+- `formal-tla/QBFTPartition.tla`  cited in: aere-research/formal-consensus/RULEAZA-TOT.md
 - `grinding_challenger.rs`  cited in: aere-research/pq-stark/README.md
 - `KNOWN-ISSUES.md`  cited in: aere-research/VERIFY-POLICY.md
 - `langspec_v11.json`  cited in: aere-research/research/pqc-onchain-verification.md
@@ -111,6 +115,7 @@ Unresolvable distinct paths in this repository: **138**.
 - `patches/AereAip21PqFinalityProofTests.cs`  cited in: aere-research/aips/AIP-21.md
 - `patches/AereRpcModule.cs`  cited in: aere-research/aips/AIP-21.md
 - `patches/aip21-finalitate-nm.py`  cited in: aere-research/aips/AIP-21.md
+- `pq/manifests/registry-v3-20836228.json`  cited in: aere-research/aips/AIP-22.md
 - `pqc-verifier.json`  cited in: aere-research/research/pqc-onchain-verification.md
 - `prompt.json`  cited in: aere-research/research/aip-draft-pqc-precompiles.md, aere-research/research/pqc-onchain-verification.md
 - `proof-aggregator-scale.json`  cited in: aere-research/research/specs/spec-recursive-aggregation-scale.md, aere-research/research/specs/spec-zk-stack.md
