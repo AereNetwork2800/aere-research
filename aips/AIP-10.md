@@ -1,5 +1,7 @@
 # AIP-10: Execution Client: Forked Besu with Nethermind as the Second Client, not Reth
 
+> **Note added 2026-10-28.** Where this document says that Besu is the sole live mainnet producer and that Nethermind is not yet a live producer on chain 2800, it describes the network until 2026-09-11. Since that date the tenth validator runs the Nethermind-derived client and proposes and seals blocks on mainnet; nine of the ten validators still run the Besu-derived client, so a fault in that client can still stop the chain, and two clients do not yet give the fault tolerance this document aims at. The decision it records is unchanged.
+
 ## Preamble
 
 | Field | Value |
