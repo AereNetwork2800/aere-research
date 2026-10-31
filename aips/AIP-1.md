@@ -238,9 +238,7 @@ correctly formed is not the same person deciding whether the idea wins.*
 - Aere consensus is QBFT on chain 2800: anchor blocks carry a post-quantum
   certificate under their hash since block 13,014,000, and since block
   24,300,000 (AIP-22 stage 4) a consensus vote counts only with the verified
-  post-quantum seal of its author (headers still carry ECDSA commit seals until
-  AIP-22 stage 5). No AIP claims or implies post-quantum consensus without the
-  limits it states. Post-quantum also applies to signatures, accounts and
+  post-quantum seal of its author (since block 25,080,000, AIP-22 stage 5, headers no longer carry ECDSA commit seals and are admitted on the Falcon-512 seal of their proposer alone; a commit still carries the ECDSA commit seal of its validator as an additional check); that arrangement has three limits: the transport between nodes is still authenticated by secp256k1, the ten validators are run by one operator, and no third party has audited it yet. No AIP claims or implies post-quantum consensus without naming them. Post-quantum also applies to signatures, accounts and
   applications (this rule corrected on 2026-10-26: until that date it said that
   Aere consensus is classical secp256k1 ECDSA QBFT and that post-quantum applies
   to signatures, accounts and applications only).

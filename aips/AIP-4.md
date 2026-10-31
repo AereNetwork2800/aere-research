@@ -199,6 +199,10 @@ true, tampered inputs return false. The recording transactions cited (XMSS,
 SPHINCS+, the Falcon-512 account userOp, and the hybrid auth) are on-chain and
 under the EIP-7825 cap.
 
+## Errata
+
+**Erratum 1 (2026-10-30).** The Motivation and the Security Considerations say that validators sign classical QBFT and that AERE consensus is not post-quantum; the note of 2026-08-19 at the top of this document dates those statements for anchor blocks, and they describe chain 2800 on the date of this document. Validators still sign their commits with secp256k1: every commit carries the ECDSA commit seal of its validator as an additional check. Since block 25,080,000 (AIP-22 stage 5) headers no longer carry ECDSA commit seals, each carrying the Falcon-512 seal of its proposer instead, and, since block 24,300,000 (AIP-22 stage 4), every vote counts only with the verified post-quantum seal of its author, and a commit still carries the ECDSA commit seal of its validator as an additional check, which Aere calls post-quantum consensus, with three limits: the transport between nodes is still authenticated by secp256k1, the ten validators are run by one operator, and no third party has audited it yet. What this AIP records, post-quantum verifiers at the application and account layer, is unchanged, and they do not address consensus. The original text is left exactly as published, per AIP-1 section 5.
+
 ## Copyright
 
 Released to the public domain (CC0). No rights reserved.

@@ -81,10 +81,7 @@ The rules that get proposals bounced fastest:
 - **Do not claim post-quantum consensus without its limits.** On chain 2800
   anchor blocks carry a post-quantum certificate under their hash since block
   13,014,000, and since block 24,300,000 (AIP-22 stage 4) a consensus vote
-  counts only with the verified post-quantum seal of its author (headers still
-  carry ECDSA commit seals until AIP-22 stage 5); the transport between nodes is
-  still secp256k1. Aere's post-quantum work is also at the signature, account
-  and application layers. A proposal that blurs this will be sent back (this
+  counts only with the verified post-quantum seal of its author (since block 25,080,000, AIP-22 stage 5, headers no longer carry ECDSA commit seals and are admitted on the Falcon-512 seal of their proposer alone; a commit still carries the ECDSA commit seal of its validator as an additional check); that arrangement has three limits: the transport between nodes is still authenticated by secp256k1, the ten validators are run by one operator, and no third party has audited it yet. Aere's post-quantum work is also at the signature, account and application layers. A proposal that names fewer of these limits, or blurs them, will be sent back (this
   rule corrected on 2026-10-26: until that date it said that Aere consensus is
   classical secp256k1 ECDSA QBFT).
 

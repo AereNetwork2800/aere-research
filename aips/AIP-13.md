@@ -87,7 +87,7 @@ Contract suite: AIP-4. Precompile activation and addresses: AIP-7. Chain ID 2800
 
 ## Errata
 
-None.
+**Erratum 1 (2026-10-30).** The Security Considerations describe consensus as classical, with validators signing secp256k1 QBFT, and say that Aere never claims post-quantum consensus. For when the first held, see the notes of 2026-10-27 and 2026-10-28 at the top of this document, which date it; that validators sign secp256k1 in QBFT stays true, since every commit carries the ECDSA commit seal of its validator as an additional check. Since block 25,080,000 (AIP-22 stage 5) headers no longer carry ECDSA commit seals, each carrying the Falcon-512 seal of its proposer instead, and, since block 24,300,000 (AIP-22 stage 4), every vote counts only with the verified post-quantum seal of its author, and a commit still carries the ECDSA commit seal of its validator as an additional check, which Aere calls post-quantum consensus, with three limits: the transport between nodes is still authenticated by secp256k1, the ten validators are run by one operator, and no third party has audited it yet. The statement that Aere never claims post-quantum consensus, and what the note of 2026-10-27 says about the headers, describe chain 2800 below block 25,080,000. The decision this AIP records, two lattice families plus hash-based schemes, is unchanged. The original text is left exactly as published, per AIP-1 section 5.
 
 ## Copyright
 
