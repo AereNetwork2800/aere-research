@@ -335,7 +335,7 @@ async function main() {
     honesty: 'A matching header root served over RPC proves both endpoints serve the same bytes; '
       + 'the load-bearing fact is that Nethermind validates on processing and rejects on '
       + 'disagreement. '
-      + 'Consensus finality is QBFT whose votes every validator attributes only through their verified post-quantum seals since block 24,300,000 (AIP-22 stage 4), with classical secp256k1 ECDSA commit seals in the header until AIP-22 stage 5 and a Falcon certificate at every anchor. '
+      + 'Consensus finality is QBFT: since block 25,080,000 (AIP-22 stage 5) headers no longer carry ECDSA commit seals and, since block 24,300,000 (AIP-22 stage 4), every vote counts only with the verified post-quantum seal of its author, and a commit still carries the ECDSA commit seal of its validator as an additional check; the transport between nodes is still authenticated by secp256k1, the ten validators are run by one operator, and no third party has audited it yet, and a Falcon certificate sits at every anchor. '
       + 'MI is execution only and this is not a post-quantum-consensus claim. Not a benchmark. Both endpoints are '
       + 'operated by the same party (the trust root does not move; what is removed is the class '
       + 'of lies needing only one client implementation). State older than the ~512-block RPC '
