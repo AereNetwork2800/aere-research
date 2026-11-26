@@ -84,7 +84,7 @@ access. That is what the harness does.
    `post_state`. No global, no cache that a later block can read, no file, no counter. A cache
    is permitted only if it is a pure function of `StateView` inputs and is invisible to the
    result (an index that can be dropped and rebuilt with byte-identical output; see the D-153 /
-   log-filter-cache lesson in `CLAUDE.md`, "a computed index is deleted without losing history").
+   log-filter-cache lesson, "a computed index is deleted without losing history").
 
 4. **Input closure.** The admissible inputs are exactly those in section 6. Anything outside
    that set (a timestamp read from the OS clock, an environment variable, a random seed, the

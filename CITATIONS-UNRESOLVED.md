@@ -13,11 +13,14 @@ Paths that DO resolve are written relative to a side-by-side checkout of the Aer
 repositories, so they begin with a repository name, for example
 `aere-contracts/contracts/pqc/AereCryptoRegistry.sol`.
 
-Unresolvable distinct paths in this repository: **139**.
+Unresolvable distinct paths in this repository: **138**.
 
 *Updated 2026-10-28:* the two TLA+ models are cited as `formal-tla/...` (the development tree, not this repository; see
 formal-consensus/RULEAZA-TOT.md), and the head registry manifest that the AIP-22 note of 2026-10-27 was read from is served at
 https://aere.network/pq/manifests/registry-v3-20836228.json, not stored here.
+
+*Updated 2026-11-26:* one path fewer: execution-kernel/MACHINE-INTERFACE-CONTRACT.md no longer cites a file of the private
+working tree.
 
 - `83-binar-nod-f2.sh`  cited in: aere-research/aips/AIP-21.md
 - `89-finalitate-usa-client2.sh`  cited in: aere-research/aips/AIP-21.md
@@ -51,7 +54,6 @@ https://aere.network/pq/manifests/registry-v3-20836228.json, not stored here.
 - `besu-pqc-precompiles-mlkem-hashtopoint.patch`  cited in: aere-research/PQC-FORK-README.md
 - `bootnodes.txt`  cited in: aere-research/VERIFY-POLICY.md
 - `build-dist.sh`  cited in: aere-research/PQC-FORK-README.md
-- `CLAUDE.md`  cited in: aere-research/execution-kernel/MACHINE-INTERFACE-CONTRACT.md
 - `compression.rs`  cited in: aere-research/pq-stark/spec-mmcs-babybear.md
 - `config.rs`  cited in: aere-research/pq-stark/spec-fri-babybear.md
 - `consensus-pqc/aip22-treapta0/REZULTATE.md`  cited in: aere-research/aips/AIP-22.md

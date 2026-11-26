@@ -89,7 +89,7 @@ and this sentence says so rather than implying otherwise.
 Stage 5 narrows the proof window as the cost curve from Stage 2 allows. Measured 2026-08-15:
 the claim-chain detector's lag is dominated by the safety margin behind the tip (about 8 blocks),
 not by proving cost, because there is no SP1 prover producing timed proofs on this machine, and
-running MODE=prove is never done on aere-infra. So the cost curve that Stage 5 would narrow
+running MODE=prove is never done on the host that serves the public RPC. So the cost curve that Stage 5 would narrow
 against does not exist yet to be measured. Stage 5 is specified and honestly NOT measurable until
 a prover produces windowed proofs with recorded wall-time. Stating this rather than publishing a
 lag number that measures the ruler and not the proving cost, which is the D-150 mistake.

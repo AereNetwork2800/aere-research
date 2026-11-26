@@ -85,11 +85,11 @@ your clone, where `formal-tla/` does not exist):
 # copy the directory outside any mounted Windows drive (a faster run)
 AERE_REPO=/path/to/the/development/tree   # formal-tla/ is not in the public aere-research repository, so this run
                                           # cannot be reproduced from a public clone today
-mkdir -p /root/ftla
-cp -f "$AERE_REPO"/formal-tla/*.tla /root/ftla/
-cp -f "$AERE_REPO"/formal-tla/*.cfg /root/ftla/
-cp -f "$AERE_REPO"/formal-tla/tla2tools.jar /root/ftla/
-cd /root/ftla
+mkdir -p "$HOME/ftla"
+cp -f "$AERE_REPO"/formal-tla/*.tla "$HOME/ftla/"
+cp -f "$AERE_REPO"/formal-tla/*.cfg "$HOME/ftla/"
+cp -f "$AERE_REPO"/formal-tla/tla2tools.jar "$HOME/ftla/"
+cd "$HOME/ftla"
 for CFG in MCpart_safety MCpart_safety_witness MCpart_safety_negctrl \
            MCpart_noprogress MCpart_liveness MCpart_liveness_negctrl; do
   java -XX:+UseParallelGC -cp tla2tools.jar tlc2.TLC QBFTPartition -config ${CFG}.cfg -deadlock
