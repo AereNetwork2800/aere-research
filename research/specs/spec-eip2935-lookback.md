@@ -1,5 +1,7 @@
 # AERE Network: Trustless Extended Block-Hash Lookback via Native EIP-2935
 
+> **Note added 2026-11-28.** The two contracts this document calls live and canonical, AereStorageProofVerifier `0xF9a1A183bEb3147D88dA5927301683fEbFb9362E` and the recent-lookback anchor AereStateRootAnchor `0x78b40a983E89c91Aefd8A62Be709bDF25ABB57cb`, are deprecated: the verifier allowed a canonical record to be overwritten (record poisoning), and the anchor is immutably wired to it. Use AereStorageProofVerifierV2 `0x487021f9aE018657B7335ADC6Fc254717751a1Dd` and AereStateRootAnchorV2 `0x0b959402283c0D2B9db4FfD7823f99782462e488`. AereHistoryStateRootAnchorV2 still points at the deprecated verifier, as this document already says.
+
 > **Note added 2026-09-24.** Validator-set figures in this document (seven validators, or nine) describe the set on the date it was written. Since 2026-09-11 chain 2800 has ten validators (f=3, commit quorum 7 of 10), all still operated by the Foundation, one of them running the second, Nethermind-derived client. The live set and its quorum are at https://aere.network/docs/network/consensus.
 
 **Chain:** AERE Network mainnet, chain ID 2800 (Hyperledger Besu QBFT). Measured mean block interval 0.5175 s over the 2,000 blocks to head 11,810,041 on 2026-08-01; seven validators, f=2, one operator.

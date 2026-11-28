@@ -1,5 +1,7 @@
 # AIP-5: sAERE Receipt Token and AereSink Immutable Flywheel
 
+> **Note added 2026-11-28.** The sAERE vault this document specifies, `0xA2125bE9C6fd4196D9F94757Df18B3a2A5e650b0`, is deprecated: do not deposit into it. A later internal review found a high-severity accounting defect: a WAERE arrival that has not yet been synced is counted in `totalAssets()` at once and again in the drip reserve, which defeats the 7-day drip and can re-open the ERC-4626 inflation attack. The corrected vault, sAEREv2 `0x9B580f9118AF4421b270cDb279CF18c03E1573a2`, measures assets against the synced balance on every read path; it is deployed but not yet wired in. AereSink is immutable and its staker-yield recipient is the deprecated vault (measured on its live bytecode on 2026-11-28), so moving the yield to sAEREv2 means deploying a new sink, as the immutability invariants below already say.
+
 ## Preamble
 
 | Field | Value |

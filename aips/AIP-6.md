@@ -1,5 +1,7 @@
 # AIP-6: ERC-4337 Passkey and Gasless Onboarding Stack
 
+> **Note added 2026-11-28.** Both passkey account factories this document names are deprecated: do not create accounts through either. The first, `0xfB0eF980667A79Fe1AB69c5f2d512118F1B30739`, can create accounts that no key controls. The V2 factory, `0x5FFa9a6487DA4641a1A1e7900ff2bD4525D34fdA`, accepted a forged signature on an account with a zero owner word: its EOA-owner path did not reject an `ecrecover` result of `address(0)`. The corrected factory is AerePasskeyAccountFactoryV2Fixed `0x8FA2B45D63EBaa4551A55d7f33a82d597e423428`, with the same interface.
+
 ## Preamble
 
 | Field | Value |
