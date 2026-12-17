@@ -1,5 +1,15 @@
 # AIP-20: Native Post-Quantum Transactions (Type 0x50, ML-DSA Authorization)
 
+## Current state (2026-12-17)
+
+**Live on chain 2800 since block 19,900,000 (2026-09-23), in both clients**, and on the public testnet 28001 since block
+2,212,000. The first transaction of this type on chain 2800 is
+`0x7cb5bdaceb475a6fee881c6a68aadf69734e78c1fd5648865c4fdde243d602e5`, in block 19,900,028; read it with
+`eth_getTransactionByHash` on `https://rpc.aere.network`.
+
+It is opt-in. Ordinary accounts keep signing with ECDSA, and an existing ECDSA account reaches a post-quantum key only by moving
+its funds to a new address. No third party has audited this work. The rest of the document keeps its dated records.
+
 > **Note added 2026-09-30.** Where this document says that consensus binds every 128th block under a hybrid
 > certificate, it describes chain 2800 from 2026-09-05 to 2026-09-29. Since block 20,746,736 (AIP-22 stage 2) a
 > Falcon-512 certificate is carried every 32nd block and SLH-DSA seals every 128th, with at least seven of ten seals
@@ -14,7 +24,7 @@
 | Author | Aere Network Foundation |
 | Type | Standards Track |
 | Category | Core |
-| Status | Draft (specification only at the Created date, when no implementation existed; implemented in both clients and proven conformant 2026-09-17; live on testnet 28001 from block 2,212,000; on chain 2800 deployed on every node 2026-09-22 and armed for block 19,900,000, see the dated records at the end) |
+| Status | Draft as a document, not ratified; **the change it specifies is live on chain 2800 since block 19,900,000 (2026-09-23)**, in both clients, and on testnet 28001 since block 2,212,000 (corrected 2026-12-17: this row still said "armed for block 19,900,000"). History: specification only at the Created date, when no implementation existed; implemented in both clients and proven conformant 2026-09-17; on every node of chain 2800 since 2026-09-22; see the dated records at the end |
 | Created | 2026-09-17 |
 | Requires | None (the ML-DSA-44 verify precompile at `0x0AE3` is reused only for conformance vectors, not on the transaction path) |
 | Supersedes | None |

@@ -1,5 +1,28 @@
 # AIP-22: Post-Quantum-Only Finality (Chained Quorum Certificates, PQ Validator Identity, ECDSA Demoted to Compatibility)
 
+## Current state (2026-12-17)
+
+**Live on chain 2800, in both clients:**
+
+| Stage | What it changed | Since block | Date |
+| --- | --- | --- | --- |
+| 1 | An anchor certificate needs at least seven of ten seals per scheme, as many as the quorum | 20,715,632 | 2026-09-29 |
+| 2 | Falcon-512 certificate every 32nd block, SLH-DSA-SHA2-128s seals every 128th | 20,746,736 | 2026-09-29 |
+| 3 | Validators are named in consensus by post-quantum ids | 20,836,228 | 2026-09-30 |
+| R | The commit seal and the certificate carry the consensus round | 24,148,752 | 2026-10-24 |
+| 4 | A vote counts only with the verified post-quantum seal of its author (on one path of the second client, since 2026-10-31) | 24,300,000 | 2026-10-25 |
+| 5 | Block headers carry no ECDSA; a header is admitted on the Falcon-512 seal of its proposer | 25,080,000 | 2026-10-30 |
+| E | No consensus message, a commit included, carries an ECDSA signature | 31,992,200 | 2026-12-17 |
+
+**Not live on chain 2800:** stage 6 (equivocation evidence), which runs on the public testnet 28001, and rule 4 of section 4,
+which neither client implements.
+
+**Still classical:** the transport between nodes (RLPx, secp256k1) and, by default, ordinary user accounts (see AIP-20).
+One operator runs all ten validators, and no third party has audited this work.
+
+The dated notes below are the record of how the document reached this state, and each describes the chain on its own date. Where
+one of them differs from this table, this table is the current state.
+
 > **Note added 2026-10-24.** Stage R of this AIP (the post-quantum commit seal bound to the consensus round, COMMIT-2, and the v3 anchor
 > certificate that carries the round; `aere.pq.commitRoundBlock`) is in force on chain 2800 since block 24,148,752 (2026-10-24; carried
 > by every validator since 2026-10-21). From that block, an anchor certificate v3 carrying the quorum of a single round proves that the
@@ -46,7 +69,7 @@
 | Author | Aere Network Foundation |
 | Type | Standards Track |
 | Category | Core |
-| Status | Draft (design only; nothing described here is implemented or deployed at the Created date) |
+| Status | Draft as a document, not ratified; **what it specifies is live on chain 2800: stages 1 to 5, stage R and stage E**, the last since block 31,992,200 (2026-12-17); stage 6 and rule 4 of section 4 are not (see Current state, above). At the Created date it was a design only, with nothing implemented or deployed |
 | Created | 2026-09-23 |
 | Requires | AIP-15 (anchor certificate under the block hash), AIP-21 (per-block seal record), the per-message post-quantum enforcement of SPEC section 2.6 (on chain 2800: commits at every validator; all four message types at the nine validators that run the primary, Besu-derived client, since block 17,700,000; at the second, Nethermind-derived client, commits since block 18,131,633 and the other three types from stage 4 of this AIP, active on chain 2800 since block 24,300,000 (2026-10-25) (corrected 2026-11-04: from block 24,300,000 until 2026-10-31 12:27Z one path of the second client took the author of a proposal that named a height below 24,300,000 from its ECDSA envelope, as the correction of 2026-11-01 to rule 3 of AIP-22 says); corrected 2026-10-09, see Errata), AIP-19 (the acceptance process) |
 | Supersedes | None |

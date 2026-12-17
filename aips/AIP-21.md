@@ -26,7 +26,7 @@
 | Author | Aere Network Foundation |
 | Type | Standards Track |
 | Category | Interface (non-consensus) |
-| Status | Draft (first half implemented in the Besu-derived client on 2026-09-18, not yet on any network at the Created date; both halves in both clients on testnet 28001 the same day; on chain 2800 on all ten validators since 2026-09-22, see the dated records at the end) |
+| Status | Draft as a document, not ratified; **live on chain 2800 on all ten validators, in both clients, since 2026-09-22**. History: first half implemented in the Besu-derived client on 2026-09-18, not yet on any network at the Created date; both halves in both clients on testnet 28001 the same day; see the dated records at the end |
 | Created | 2026-09-18 |
 | Requires | AIP-15 (post-quantum anchor certificates), the per-Commit post-quantum seal enforced on chain 2800 since 2026-09-05 |
 | Supersedes | None |
