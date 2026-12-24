@@ -159,7 +159,11 @@ is missing.
 **Two related confusions to keep out of Aere copy.** First, this burn is a cut of
 the **validator coinbase reward**, not an EIP-1559 base-fee burn; QBFT credits
 fees to the proposer's coinbase and burns nothing at the consensus layer, which is
-why the mechanism is a contract above consensus. Second, chain 2800 does separately
+why the mechanism is a contract above consensus. *(Corrected 2026-12-24: the second half of this sentence is wrong. `londonBlock` is 0, so the
+protocol destroys the EIP-1559 base fee of every transaction and the proposer's account is credited with the priority fee alone; measured on 28
+blocks from every period of the chain, where the sum of all balances a block changes falls by exactly `gasUsed` x `baseFeePerGas`. The contract
+burn of this AIP is separate and applies to priority fees. Since block 20,836,228 a validator's fee account is its post-quantum `id`, which cannot
+send until Falcon-512 transactions are activated, AIP-22 section 3.1, so the splitter receives nothing.)* Second, chain 2800 does separately
 run a 1 Gwei base-fee **floor** from block 10,141,734 (AIP-17); a floor sets a
 minimum price and removes no supply. Conflating the floor with the burn produces a
 statement that is wrong twice.

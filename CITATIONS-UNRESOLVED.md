@@ -13,7 +13,7 @@ Paths that DO resolve are written relative to a side-by-side checkout of the Aer
 repositories, so they begin with a repository name, for example
 `aere-contracts/contracts/pqc/AereCryptoRegistry.sol`.
 
-Unresolvable distinct paths in this repository: **138**.
+Unresolvable distinct paths in this repository: **137** (138 until 2026-12-24, when `bootnodes.txt` was removed: a file of that name is now published as `aere-node/testnet/bootnodes.txt`).
 
 *Updated 2026-10-28:* the two TLA+ models are cited as `formal-tla/...` (the development tree, not this repository; see
 formal-consensus/RULEAZA-TOT.md), and the head registry manifest that the AIP-22 note of 2026-10-27 was read from is served at
@@ -52,7 +52,6 @@ working tree.
 - `audit-package-pq-consensus/evidence/EVIDENCE-INDEX.md`  cited in: aere-research/aips/AIP-22.md
 - `batch-prover-recovered/bin/aere-prover/Cargo.toml`  cited in: aere-research/pq-stark/export-inner-stark-vector.md
 - `besu-pqc-precompiles-mlkem-hashtopoint.patch`  cited in: aere-research/PQC-FORK-README.md
-- `bootnodes.txt`  cited in: aere-research/VERIFY-POLICY.md
 - `build-dist.sh`  cited in: aere-research/PQC-FORK-README.md
 - `compression.rs`  cited in: aere-research/pq-stark/spec-mmcs-babybear.md
 - `config.rs`  cited in: aere-research/pq-stark/spec-fri-babybear.md
