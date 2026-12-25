@@ -35,7 +35,7 @@ The table below gives the genesis-v2 allocation and, next to it, the balance act
 
 | Allocation | Allocated at genesis | Held at head 11,810,041 | Address |
 |---|---|---|---|
-| Strategic Investor (sold off-chain) | 100,000,000 | 100,000,000 | `0xaee2f3989f0AB23296Fa3b92247fe67587141311` |
+| Strategic Investor (unmoved since genesis) | 100,000,000 | 100,000,000 | `0xaee2f3989f0AB23296Fa3b92247fe67587141311` |
 | Foundation (chain admin / contract owner) | 180,000,000 | 179,999,989.9987 | `0x0243A4f47D44b40b65D33f20329dE20D00c6f3C3` |
 | Mining Reserve | 1,400,000,000 | 1,400,000,000 | `0x038f59A40ceeCd599A4588E4B0ff4642a0fbfFB8` |
 | Ecosystem Reserve | 560,000,000 | **0.6999958** | `0xB6a364F47d21DC2CbEB803565c111c1026e11C75` |
